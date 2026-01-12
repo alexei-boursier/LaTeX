@@ -1,0 +1,1305 @@
+\documentclass[oneside]{book}
+\usepackage{microtype}
+\usepackage[a4paper]{geometry}
+\usepackage[french]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+\usepackage[mathscr]{eucal}
+\usepackage{stmaryrd}
+\usepackage{lmodern}
+\usepackage{tikz}
+\usepackage{lipsum}
+\usetikzlibrary{positioning}
+\usetikzlibrary {quotes}
+
+\tikzset{every loop/.style={}}
+\tikzset{every edge quotes/.style={fill=white,font=\scriptsize,draw=none}}
+\tikzset{every node/.style={shape=circle,draw=black,font=\scriptsize}}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}{Théorème}[chapter]
+\newtheorem{algorithme}{Algorithme}[chapter]
+\newtheorem{propriete}{Propriété}[chapter]
+
+\theoremstyle{definition}
+\newtheorem{definition}{Définition}[chapter]
+
+\theoremstyle{remark}
+\newtheorem*{exemple}{Exemple}
+\newtheorem*{remarque}{Remarque}
+\newtheorem*{notation}{Notation}
+
+% https://tex.stackexchange.com/questions/2441/how-to-add-a-forced-line-break-inside-a-table-cell
+\newcommand{\specialcell}[2][c]{%
+  \begin{tabular}[#1]{@{}c@{}}#2
+\end{tabular}}
+
+\newcommand{\annotatedgraph}[2]{
+  \begin{center}
+    \begin{tabular}{c l}
+      \begin{minipage}{\dimexpr0.5\linewidth-2\tabcolsep\relax}
+        \begin{center}
+          \begin{tikzpicture}
+            #1
+          \end{tikzpicture}
+        \end{center}
+      \end{minipage}
+      &
+      \begin{minipage}{\dimexpr0.5\linewidth-2\tabcolsep\relax}
+        #2
+      \end{minipage}
+    \end{tabular}
+  \end{center}
+}
+
+\makeatletter
+\let\@marginpar\marginpar
+\renewcommand{\marginpar}[1]{\@marginpar{\raggedright{\footnotesize #1}}}
+\makeatother
+
+% https://tex.stackexchange.com/questions/3177/how-to-change-the-numbering-of-part-chapter-section-to-alphabetical-r
+\renewcommand\thesection{\Roman{section}}
+\renewcommand\thesubsection{\arabic{subsection})}
+\renewcommand\thesubsubsection{\alph{subsubsection})}
+
+\setcounter{secnumdepth}{3}
+
+\title{Mathématiques Expertes}
+\author{TA}
+\date{2025--2026}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+\part{Nombres complexes}
+
+\chapter{Partie algébrique}
+
+\part{Arithmétique}
+
+\chapter{Divisibilité dans $\mathbb{Z}$, nombres premiers}
+
+\part{Graphes et matrices}
+
+\chapter{Introduction à la théorie des graphes}
+
+\section{Généralités}
+
+\subsection{Définition}
+
+\begin{definition}[graphe]
+Un graphe (ou réseau) est un schéma constitué de sommets (ou n{\oe}uds) et d'arêtes (ou arcs).
+\end{definition}
+
+\begin{definition}[ordre d'un graphe]
+L'ordre du graphe est le nombre de sommets.
+\end{definition}
+
+\begin{definition}[degré d'un sommet]
+Le degré (ou puissance) d'un sommet est le nombre d'arêtes qui ont pour extrémité ce sommet.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tabular}{c c}
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \draw
+    node[shape=circle,draw=black] (A) at (-1,0) {}
+    node[anchor=north,draw=none,shape=rectangle] at (A.south) {Impair};
+    \node[shape=circle,draw=black] (B) at (1,0)  {};
+    \node[shape=circle,draw=black] (C) at (-2,2) {};
+    \draw
+    node[shape=circle,draw=black] (D) at (2,2)  {}
+    node[anchor=west,draw=none,shape=rectangle] at (D.east) {Impair};
+    \draw
+    node[shape=circle,draw=black] (E) at (0,3)  {}
+    node[anchor=south,draw=none,shape=rectangle] at (E.north) {Pair};
+
+    \begin{scope}[every node/.style={fill=white,circle}]
+      %  node {} % [->]
+      \path (A) edge (C);
+      \path (C) edge (E);
+      \path (E) edge (D);
+      \path (D) edge (B);
+      \path (B) edge (A);
+      \path (D) edge (A);
+      \path (D) edge (A);
+    \end{scope}
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+
+    \node[shape=circle,draw=black] (A) at (0,0)  {};
+    \node[shape=circle,draw=black] (B) at (2,2)  {};
+    \node[anchor=west,draw=none,shape=rectangle] at (B.east) {Degré 4};
+    \node[shape=circle,draw=black] (C) at (0,4)  {};
+    \node[shape=circle,draw=black] (D) at (-2,2)  {};
+
+    \node[anchor=south,draw=none,shape=rectangle] at (C.north) {Degrés pairs};
+
+    \begin{scope}[every node/.style={fill=white,circle}]
+      %  node {} % [->]
+      \path (A) edge (B);
+      \path (B) edge (C);
+      \path (C) edge (D);
+      \path (D) edge (A);
+      \path (A) edge[bend right=30] (B);
+      \path (A) edge[bend left=30] (B);
+    \end{scope}
+  \end{tikzpicture}
+\end{tabular}
+\begin{tabular}{c c c}
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+
+    \node[shape=circle,draw=black] (A) at (1,0)  {};
+    \node[shape=circle,draw=black] (B) at (2,2)  {};
+    \node[shape=circle,draw=black] (C) at (0,3)  {};
+    \node[anchor=west,draw=none] at (C.east) {Pair};
+    \node[shape=circle,draw=black] (D) at (-2,2)  {};
+    \node[shape=circle,draw=black] (E) at (-1,0)  {};
+
+    \begin{scope}[every node/.style={fill=white,circle}]
+      %  node {} % [->]
+      \path (A) edge (C);
+      \path (C) edge (E);
+      \path (E) edge (B);
+      \path (B) edge (D);
+      \path (D) edge (A);
+    \end{scope}
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node[shape=circle,draw=black] (A) at (1,0)  {};
+    \node[shape=circle,draw=black] (B) at (-1,0)  {};
+
+    \begin{scope}[every node/.style={fill=white,circle}]
+      %  node {} % [->]
+      \path (A) edge[bend right=45] (B);
+      \path (A) edge[bend left=45] (B);
+      \path (A) edge[in=-45,out=45,loop] (A);
+      \path (B) edge[in=-135,out=135,loop] (B);
+    \end{scope}
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node[shape=circle,draw=black] (A) at (-2,1)  {};
+    \node[shape=circle,draw=black] (B) at (0,1)  {};
+    \node[shape=circle,draw=black] (C) at (2,1)  {};
+    \node[shape=circle,draw=black] (D) at (2,0)  {};
+
+    \begin{scope}[every node/.style={fill=white,circle}]
+      %  node {} % [->]
+      \path (A) edge (B);
+      \path (B) edge (0,0);
+      \path (0,0) edge (D);
+      \path (B) edge (C);
+    \end{scope}
+  \end{tikzpicture}
+\end{tabular}
+\end{center}
+\end{exemple}
+
+\subsection{Propriété}
+
+\begin{theoreme}
+Pour tout graphe, la somme des degrés est égale au double du nombre d'arêtes.
+\end{theoreme}
+
+\begin{proof}
+En ajoutant tous les degrés des sommets on ajoute le nombre d'arêtes qui s'y rattachent. Chaque arête est ainsi comptée deux fois.
+\end{proof}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node[shape=circle,draw=black] (A) at (-2,0)  {};
+\node[shape=circle,draw=black] (B) at (2,0)  {};
+\node[shape=circle,draw=black] (C) at (0,1.5)  {};
+\node[shape=circle,draw=black] (D) at (-2,3)  {};
+\node[shape=circle,draw=black] (E) at (2,3)  {};
+\node[shape=circle,draw=black] (F) at (0,5)  {};
+
+\begin{scope}[every node/.style={fill=white,circle}]
+  %  node {} % [->]
+  \path (A) edge (B) edge (C) edge (D);
+  \path (B) edge (C) edge (E);
+  \path (C) edge (D) edge (E);
+  \path (D) edge (E) edge (F);
+  \path (E) edge (F);
+\end{scope}
+}{
+$\mathcal{G}$ d'ordre 6
+}
+\end{exemple}
+
+\begin{theoreme}
+Dans tout graphe, le nombre de sommets de degré impair est pair.
+\end{theoreme}
+
+\begin{proof}
+Dans un graphe on a des sommets de degré pair et des sommets de degré impair.
+\[
+\underbrace{\sum_{\text{tous les sommets}}}_{\text{pair}} = \underbrace{\sum_{\text{p}}}_{\text{pair}} + \sum_{\text{i}}
+\]
+Le nombre de sommets de degré pair est forcément un nombre pair.
+\end{proof}
+
+\begin{definition}[sommets adjacent]
+Dire que 2 sommets sont \underline{adjacents} (ou voisins) signifie qu'ils sont liés par au moins une arête.
+\end{definition}
+
+\begin{definition}[graphe complet]
+Dire qu'un graphe est \underline{complet} signifie que deux sommets distincts quelconques sont adjacents.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tabular}{c c c}
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (-2,2)  {A};
+    \node (B) at (2,2)  {B};
+    \node (C) at (0,0)  {};
+    \node (D) at (0,4)  {};
+
+    \path (A) edge (C) edge (D);
+    \path (B) edge (C) edge (D);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (-1,0) {};
+    \node (B) at (-2,2) {};
+    \node (C) at (0,4) {};
+    \node (D) at (2,2) {};
+    \node (E) at (1,0) {};
+
+    \path (A) edge (B) edge (C) edge (D) edge (E);
+    \path (B) edge (C) edge (D) edge (E);
+    \path (C) edge (D) edge (E);
+    \path (D) edge (E);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (0,3) {A};
+    \node[dotted] (B) at (3,3) {B};
+    \node[dotted] (C) at (0,0) {C};
+    \node[dashed] (D) at (3,0) {D};
+
+    %  node {} % [->]
+    \path (A) edge (B) edge (C) edge (D);
+    \path (C) edge (D);
+  \end{tikzpicture}
+
+  \\ \noalign{\vskip 1em}
+
+  $A$ n'est pas adjacent à $B$.
+  &
+  $\mathcal{G}$ est un graphe complet.
+  &
+\end{tabular}
+\end{center}
+\end{exemple}
+
+\begin{definition}[sous-graphe]
+\'{E}tant donné un graphe $\mathcal{G}$, on appelle sous-graphe de $\mathcal{G}$ tout graphe constitué de certains sommets de $\mathcal{G}$ et de \emph{toutes} les arêtes qui les relient.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tabular}{c c c}
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (-1,0) {A};
+    \node (B) at (1,0) {B};
+    \node (C) at (0,1) {C};
+    \node (D) at (0,-1) {};
+
+    %  node {} % [->]
+    \path (A) edge (B) edge (C) edge (D);
+    \path (B) edge (C) edge (D);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (-1,0) {A};
+    \node (B) at (1,0) {B};
+    \node (C) at (0,1) {C};
+
+    %  node {} % [->]
+    \path (A) edge (B) edge (C);
+    \path (B) edge (C);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center)]
+    \node (A) at (-1,0) {A};
+    \node (B) at (1,0) {B};
+    \node (C) at (0,1) {C};
+
+    %  node {} % [->]
+    \path (A) edge (B);
+    \path (B) edge (C);
+  \end{tikzpicture}
+  \\ \noalign{\vskip 1em}
+  $\mathcal{G}$
+  &
+  Sous-graphe de $\mathcal{G}$
+  &
+  Pas un sous-graphe de $\mathcal{G}$
+\end{tabular}
+\end{center}
+\end{exemple}
+
+\begin{definition}[graphe orienté]
+Dire qu'un graphe est orienté signifie que ses arêtes sont munies d'un sens allant d'un sommet origine à un sommet extrémité. Une arête non-orientée est considérée comme orientée dans les deux sens.
+\end{definition}
+\begin{exemple}
+Pour traverser une chaîne de montagnes il faut passer par plusieurs cols reliés entre eux par des voies ne pouvant être franchies que dans un seul sens. On peut représenter cette situation par un \underline{graphe orienté}. Chaque arête représente un col et chaque sommet représente un carrefour de chemins.
+\begin{center}
+\begin{tikzpicture}
+  \node (A) at (-1,2) {A};
+  \node (B) at (-1,0) {B};
+  \node (C) at (-1,-2) {C};
+  \node (D) at (1,2) {D};
+  \node (E) at (-3,0) {E};
+  \node (F) at (1,-2) {F};
+  \node (G) at (1,0) {G};
+  \node (S) at (3,0) {S};
+
+  %  node {} % [->]
+  \path (A) edge[<-] (B) edge[->] (D) edge[<-] (E) edge[->] (G);
+  \path (B) edge[<-] (C) edge[<-] (E);
+  \path (C) edge[<-] (E) edge[->] (F) edge[->] (G);
+  \path (D) edge[<-,bend left=22.5] (F) edge[<-] (G) edge[<-] (S);
+  \path (F) edge[->] (G) edge (S);
+\end{tikzpicture}
+\end{center}
+\end{exemple}
+
+\begin{definition}[graphe étiqueté]
+Dire qu'un graphe est étiqueté signifie que chaque arête est munie d'une étiquette donnant une information.
+\end{definition}
+
+\begin{exemple}
+Entre deux villes existent 3 moyens de transport.
+\begin{center}
+\begin{tikzpicture}
+  \node (A) at (-2,0) {};
+  \node (B) at (2,0) {};
+
+  \path (A) edge["train"] (B);
+  \path (A) edge["route",bend left=45] (B);
+  \path (A) edge["canal",bend right=45] (B);
+\end{tikzpicture}
+\end{center}
+\end{exemple}
+
+\begin{definition}[graphe simple]
+On dit aussi qu'un graphe est simple lorsque entre deux sommets distincts quelconques il y a au plus une arête.
+\end{definition}
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tabular}{c c}
+  \begin{tikzpicture}
+    \node (A) at (-2,0) {};
+    \node (B) at (0,2) {};
+    \node (C) at (2,0) {};
+
+    \path (A) edge (B);
+    \path (B) edge (C);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}
+    \node (A) at (-2,0) {};
+    \node (B) at (0,2) {};
+    \node (C) at (2,0) {};
+
+    \path (A) edge (B) edge[bend left=45] (B);
+    \path (B) edge (C);
+  \end{tikzpicture}
+  \\ \noalign{\vskip 1em}
+  Graphe simple
+  &
+  Graphe non simple
+\end{tabular}
+\end{center}
+\end{exemple}
+
+\section{Chaînes d'un graphe}
+
+\subsection{Définition}
+
+\begin{definition}[chaîne]
+Une chaîne (ou un chemin) est une liste ordonnée d'arêtes telle que l'extrémité de chacune (sauf la dernière) soit l'origine de la suivante.
+\end{definition}
+
+\begin{definition}[chaîne fermée]
+Dire qu'un chemin est fermé signifie que son origine et son extrémité sont confondues.
+\end{definition}
+
+\begin{definition}[cycle]
+Un cycle est une chemin fermé composé d'arêtes toutes distinctes.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node (E) at (0,0) {E};
+\node (A) at (1,1) {A};
+\node (C) at (1,0) {C};
+\node (B) at (1,-1) {B};
+\node (K) at (2, 1) {K};
+\node (D) at (2,-1) {D};
+\node (F) at (3,1) {F};
+\node (G) at (3,0) {G};
+\node (H) at (3,-1) {H};
+\node (S) at (4,0) {S};
+\node (J) at (4,-1) {J};
+
+\path (E) edge (A) edge (B);
+\path (C) edge (A) edge (B) edge (K) edge (G);
+\path (A) edge (K);
+\path (B) edge (D);
+\path (K) edge (F);
+\path (D) edge (H);
+\path (F) edge (G);
+\path (G) edge (S);
+\path (H) edge (J);
+\path (J) edge (S);
+}{
+\begin{itemize}
+  \item $EACGSJ$ est une chaîne
+  \item $EACKACBE$ est un chemin fermé
+  \item $CKFGC$ est un cycle
+\end{itemize}
+}
+\end{exemple}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node (A) at (-1,0) {};
+\node (B) at (1,0) {};
+
+\path (A) edge["b",bend left=45,->] (B);
+\path (A) edge["c",bend right=45,->] (B);
+\path (A) edge["a",in=-135,out=135,loop,->] (A);
+\path (B) edge["d",in=-45,out=45,loop,->] (B);
+}{
+\begin{itemize}
+  \item aabdd est un mot reconnu par le graphe
+  \item aca n'est pas reconnu
+\end{itemize}
+}
+\end{exemple}
+
+\subsection{Graphes connexes}
+
+\begin{definition}[graphe connexe]
+Dire qu'un graphe est connexe signifie qu'entre deux sommets distincts quelconques il y a au moins une chaîne.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node (A) at (0,1) {A};
+\node (C) at (-1,0) {};
+\node (D) at (1,0) {};
+
+\node (B) at (0,0) {B};
+\node (E) at (1,-1) {};
+\node (F) at (2,0) {};
+
+\path (C) edge (A);
+\path (A) edge (D);
+
+\path (B) edge (E);
+\path (E) edge (F);
+}{
+Graphe non connexe, contrairement à tous les exemples précédents
+}
+\end{exemple}
+
+\subsection{Chaînes Euleriennes}
+
+\begin{definition}[chaîne eulerienne]
+Dire qu'une chaîne est eulerienne signifie qu'elle contient une et une seule fois chaque arête.
+\end{definition}
+
+\begin{exemple}
+Le problème des 7 ponts à Köningsberg.
+\end{exemple}
+
+\begin{theoreme}[Théorème d'Euler]
+Un graphe connexe admet une chaîne eulerienne si et seulement si il possède 0 ou 2 sommets de degré impair.
+\end{theoreme}
+
+\begin{remarque}
+Lorsque le graphe a 0 sommets de degré impair il existe alors un cycle eulerien (parcourant toutes les arêtes une et une seule fois en revenant au point de départ).
+\end{remarque}
+
+\begin{remarque}
+Lorsque le graphe a 2 sommets de degré impair il admet une chaîne eulerienne reliant ces deux sommets entre eux comme origine et extrémité.
+\end{remarque}
+
+\begin{proof}\mbox{}
+\begin{itemize}
+\item[$\Longrightarrow$]
+  Supponsons qu'un graphe connexe admette une chaîne eulerienne partant d'un sommet $D$ (départ) et arrivant à un sommet $F$ (fin). Le graphe étant connexe, tout autre sommet est traversé par une chaîne qui arrive par une arête et repart par une autre.
+  \begin{center}
+    \begin{tikzpicture}
+      \node (O) at (0,0) {1};
+      \node[anchor=south,draw=none] at (O.north) {D};
+      \node (A) at (3,1) {4};
+      \node (B) at (3,-1) {2};
+      \node (C) at (5,2) {2};
+      \node (D) at (5,0) {4};
+      \node (F) at (8,0) {1};
+      \node[anchor=south,draw=none] at (F.north) {F};
+
+      \draw[dotted] ([shift=(-45:3)]4,0) arc (-45:45:3);
+      \draw[dotted] ([shift=(135:3)]4,0) arc (135:225:3);
+
+      \path (O) edge (A);
+      \path (A) edge (B) edge (C) edge (D);
+      \path (B) edge (D);
+      \path (C) edge (D);
+      \path (D) edge (F);
+    \end{tikzpicture}
+  \end{center}
+  Ainsi tous les sommets autres que $D$ et $F$ sont de degré pair (2 sommets d'ordre impair, tous les autres sont d'ordre pair).
+\item[$\Longleftarrow$]
+  Supposons qu'un graphe connexe ait au plus deux sommets de degré impair. D'après le théorème qui conclut que le nombre de sommets de degré impair est pair il y en a donc 0 ou 2.
+  \begin{description}
+    \item[Premier cas] Si il y a 0 sommets de degré impair, alors, partant d'un sommet $A$, on peut trouver un sommet $B$ adjacent, $B$ étant de degré pair ; on peut aussi trouver une autre arête partant de $B$ et ainsi de suite. On revient nécessairement à un sommet déjà visité puisque le nombre de sommets est fini. Si on a utilisé toutes les arêtes une seule fois on a fini. Sinon, on efface le cycle obtenu, les degrés sont à nouveau de degré pair et on peut donc recommencer à partir d'un sommet de ce cycle de degré non nul. On continue jusqu'à ce que toutes les arêtes aient été utilisées. Les cycles obtenus peuvent alors être connectés entre eux pour former un cycle eulerien.
+    \item[Deuxième cas]
+      Il y a 2 sommets de dégré impair, nommons les $D$ et $F$. En les reliant par une arête supplémentaire, on se ramène au cas précédent. Le graphe admet un cycle. En supprimant l'arête rajoutée, on obtient seulement un cycle intérieur reliant $D$ à $F$.
+      \begin{center}
+        \begin{tikzpicture}
+          \node (O) at (0,0) {D};
+          \node (A) at (3,-1) {};
+          \node (B) at (3,1) {};
+          \node (C) at (5,1) {};
+          \node (D) at (5,-1) {};
+          \node (F) at (8,0) {F};
+
+          \path (O) edge (A);
+          \path (A) edge (B);
+          \path (B) edge (C);
+          \path (C) edge (D);
+          \path (D) edge (A);
+          \path (B) edge[bend left=45] (F);
+          \path (F) edge[bend left=45,dashed] (O);
+        \end{tikzpicture}
+      \end{center}
+  \end{description}
+\end{itemize}
+\end{proof}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node (A) at (0,2) {};
+\node (B) at (0,0) {};
+\node (C) at (0,-2) {};
+\node (D) at (4,0) {};
+
+\path (A) edge[bend left=45] (B) edge[bend right=45] (B) edge[bend left=45] (D);
+\path (C) edge[bend left=45] (B) edge[bend right=45] (B) edge[bend right=45] (D);
+\path (B) edge (D);
+}{
+Il y a 4 sommets de degré impair. Parcourir tous les ponts une et une seule fois revient à trouver une chaîne eulerienne. D'après le théorème d'Euler, il n'en existe pas.
+}
+\end{exemple}
+
+\begin{exemple}\mbox{}
+\annotatedgraph{
+\node (A) at (-2,0) {};
+\node (B) at (2,0) {};
+\node (C) at (0,1.5) {};
+\node (D) at (-2,3) {};
+\node (E) at (2,3) {};
+\node (F) at (0,4.5) {};
+
+\path (A) edge (B) edge (C) edge (D);
+\path (B) edge (C) edge (E);
+\path (C) edge (D) edge (E);
+\path (D) edge (E) edge (F);
+\path (E) edge (F);
+}{
+Il y a 2 sommets de degrés impairs. Il existe une chaîne eulerienne partant de l'un des sommets de degré impair et arrivant à l'autre sommet de degré impair.
+}
+\end{exemple}
+
+\subsection{Longueur d'une chaîne}
+
+\begin{definition}[longueur d'une chaîne]
+La longueur d'une chaîne est le nombre de sommets qui la composent.
+\end{definition}
+
+\begin{definition}[distance de deux sommets]
+Dans un graphe connexe, la distance entre deux sommets est la longueur de la plus courte chaîne qui peut les relier.
+\end{definition}
+
+\begin{definition}[diamètre d'un graphe]
+Le diamètre d'un graphe connexe est la plus grande distance entre deux sommets.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tikzpicture}[scale=2]
+  \node (E) at (0,0) {E};
+  \node (A) at (1,1) {A};
+  \node (B) at (1,-1) {B};
+  \node (C) at (2,0) {C};
+  \node (K) at (2,1) {K};
+  \node (D) at (2,-1) {D};
+  \node (F) at (3,1) {F};
+  \node (G) at (3,0) {G};
+  \node (H) at (3,-1) {H};
+  \node (S) at (4,0) {S};
+  \node (J) at (4,-1) {J};
+  \node (I) at (5,0) {I};
+
+  \path (E) edge["1"] (A);
+  \path (E) edge (B);
+  \path (A) edge (K) edge["2"] (C);
+  \path (B) edge (C) edge (D);
+  \path (K) edge (C) edge (F);
+  \path (C) edge["3"] (G);
+  \path (D) edge (H);
+  \path (F) edge (G);
+  \path (G) edge["4"] (S);
+  \path (H) edge (J);
+  \path (S) edge (J) edge["5"] (I);
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item La chaîne $EACGSI$ a pour longueur 5.
+\item La chaîne $EACKACBE$ a pour longueur 7.
+\item La chaîne $CKFGC$ a pour longueur 4.
+\item La distance entre $E$ et $I$ est de 5.
+\item La distance entre $A$ et $G$ est de 2.
+\item La distance esntre $C$ et $H$ est de 3.
+\item Le diamètre est de 5.
+\end{itemize}
+\end{exemple}
+
+\section{Graphes pondérés}
+
+\subsection{Définition}
+
+\begin{definition}[graphe pondéré]
+Dire qu'un graphe est pondéré signifie qu'à chaque arête est associé un réel qu'on appelle son poids.
+\end{definition}
+
+\begin{definition}[poids d'une chaîne]
+Le poids d'une chaîne est la somme des poids des arêtes qui la composent.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{itemize}
+\item Le réseau fermé indiquant les distances entre chaque gare.
+\item Le réseau des autoroutes indiquant le tarif de chaque tronçon d'autoroute.
+\end{itemize}
+\end{exemple}
+
+\noindent \`{A} cette notion se pose le problème de déterminer une chaîne de poids minimal allant d'un sommet $E$ à un sommet $S$.
+
+\subsection{Algorithme de Dijkstra (1959)}
+
+\begin{algorithme}[Algorithme de Dijkstra]
+On cherche une chaîne de poids minimal entre un sommet $E$ appelé entrée et un sommet $S$ appelé sortie.
+\begin{enumerate}
+\item Attribuer à $E$ le poids définitif 0.
+\item Attribuer provisoirement aux sommets adjacents à $E$ le poids des arêtes qui les relient à $E$ en les marquant $(E)$ afin d'indiquer la provenance et attribuer à tous les autres sommets le poids $+\infty$.
+\item Tant que tous les sommets n'ont pas un poids définitif et que $S$ n'st pas affecté le plus petit poids provisoire, faire :
+  \begin{enumerate}
+    \item Parmis tous les sommets provisoirement pondérés, en choisir un, $T$, de poids provisoire minimal et le fixer en poids définitif.
+    \item Pour tout sommet $T'$ adjacent à $T$, calculer la somme $s$ du poids de $T$ et du poids le reliant à $T'$.
+    \item Si $s$ est inférieur au poids provisoire de $T'$, alors attribuer à $T'$ le poids $s$ comme nouveau poids provisoire, en le marquant $(T)$ afin d'indiquer sa provenance.
+  \end{enumerate}
+\end{enumerate}
+On construit pas à pas le tableau suivant permettant de suivre la progression de la réalisation de l'algorithme jusqu'à son \underline{terme}.
+\end{algorithme}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tikzpicture}[scale=2]
+  \node (E) at (0,0) {E};
+  \node (A) at (1,1) {A};
+  \node (B) at (1,-1) {B};
+  \node (C) at (2,0) {C};
+  \node (K) at (2,1) {K};
+  \node (D) at (2,-1) {D};
+  \node (F) at (3,1) {F};
+  \node (G) at (3,0) {G};
+  \node (H) at (3,-1) {H};
+  \node (S) at (4,0) {S};
+  \node (J) at (4,-1) {J};
+
+  \path (E) edge["3"] (A);
+  \path (E) edge["2"] (B);
+  \path (A) edge["2"] (K) edge["1"] (C);
+  \path (B) edge["2"] (C) edge["2"] (D);
+  \path (K) edge["1"] (C) edge["3"] (F);
+  \path (C) edge["5"] (G);
+  \path (D) edge["3"] (H);
+  \path (F) edge["1"] (G);
+  \path (G) edge["3"] (S);
+  \path (H) edge["4"] (J);
+  \path (S) edge["2"] (J);
+\end{tikzpicture}
+\end{center}
+\begin{center}
+\begin{tabular}{| c | c | c | c | c | c | c | c | c | c | c | c |}
+  E & A & B & C & D & F & G & H & I & J & K & S \\ \hline
+  0 & 3 (E) & 2 (E) & $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ \\
+  --- & 3 (E) & 2 (E) & 4 (B) & 4 (B) & $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ \\
+  --- & 3 (E) & --- & 4 (B) & 4 (B) & $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ &  $+\infty$ & 5 (A) & $+\infty$ \\
+  --- & --- & --- & 4 (B) & 4(B) & $+\infty$ & 9 (C) & $+\infty$ &  $+\infty$ &  $+\infty$ & 5 (A) & $+\infty$ \\
+\end{tabular}
+\\
+\mbox{\vdots}
+\end{center}
+Pour aller de $E$ à $S$ le poids minimal du chemin est 12 : $EBCGS$.
+\end{exemple}
+
+\begin{remarque}
+Entre deux sommets il peut y avoir plusieurs chaînes de poids minimal.
+\end{remarque}
+
+\section{Coloriage d'un graphe}
+
+\subsection{Définition}
+
+\begin{definition}[colorier un graphe]
+Colorier un graphe c'est associer à chaque sommet une couleur de façon à ce que deux sommets adjacents soient toujours de couleurs différentes.
+\end{definition}
+
+\begin{definition}[nombre chromatique d'un graphe]
+Le nombre chromatique d'un graphe est le plus petit nombre de couleurs nécessaires pour colorier ce gaphe : $\gamma$.
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tabular}{ c c c }
+  \begin{tikzpicture}[baseline=(current bounding box.center),scale=.8]
+    \node (A) at (-2,1) {};
+    \node (B) at (0,2) {};
+    \node (C) at (2,1) {};
+    \node (D) at (2,-1) {};
+    \node (E) at (0,-2) {};
+    \node (F) at (-2,-1) {};
+
+    \path (A) edge (B) edge (C) edge (D) edge (E) edge (F);
+    \path (B) edge (C) edge (D) edge (E) edge (F);
+    \path (C) edge (D) edge (E) edge (F);
+    \path (D) edge (E) edge (F);
+    \path (E) edge (F);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center),scale=.8]
+    \node (A) at (-2,2) {};
+    \node (B) at (2,2) {};
+    \node (C) at (2,-2) {};
+    \node (D) at (-2,-2) {};
+
+    \path (A) edge (B) edge (D);
+    \path (C) edge (B) edge (D);
+  \end{tikzpicture}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.center),scale=.8]
+    \node (A) at (-1.25,0) {};
+    \node (B) at (-2,2.5) {};
+    \node (C) at (0,4) {};
+    \node (D) at (2,2.5) {};
+    \node (E) at (1.25,0) {};
+
+    \path (A) edge (C) edge (D);
+    \path (B) edge (D) edge (E);
+    \path (C) edge (E);
+  \end{tikzpicture}
+
+  \\ \noalign{\vskip 1em}
+
+  \specialcell{$\gamma = 5$ \\ autant que l'ordre du graphe complet}
+  &
+  $\gamma = 2$
+  &
+  $\gamma = 3$
+\end{tabular}
+\end{center}
+\end{exemple}
+
+\begin{propriete}[coloration d'un graphe complet]
+Si un graphe est complet, son nombre chromatique est égal à son ordre. En effet chaque sommet est adjacent à tous les autres donc il faut une couleur différente pour chaque sommet et cela suffit.
+\end{propriete}
+
+\begin{algorithme}[Algorithme de coloriage d'un graphe]\mbox{}
+\begin{enumerate}
+\item Numéroter les sommets dans l'ordre des degrés décroissants.
+\item Tant qu'il reste des sommets à choisir :
+  \begin{enumerate}
+    \item Choisir une nouvelle couleur, appelée couleur courante.
+    \item Chercher dans la liste ordonnée des sommets le premier sommet non colorié et le colorier avec la couleur courante.
+    \item Colorier avec la couleur courante et en respectant leur ordre tous les sommets non coloriés, non adjacents au dernier sommet colorié et non adjacents entre eux.
+  \end{enumerate}
+\end{enumerate}
+\end{algorithme}
+
+\begin{exemple}\mbox{}
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=red!50] (S1) at (0,0) {$S_1$};
+  \node[draw=blue!50] (S2) at (0,2) {$S_2$};
+  \node[draw=green!50] (S3) at (-2,0) {$S_3$};
+  \node[draw=blue!50] (S4) at (-2,-2) {$S_4$};
+  \node[draw=red!50] (S5) at (3,0) {$S_5$};
+  \node[draw=green!50] (S6) at (2,-2) {$S_6$};
+  \node[draw=blue!50] (S7) at (1,-1) {$S_7$};
+
+  \draw[dashed] (-1,1) circle (2);
+  \node at (-2,2) {$\mathcal{G}'$};
+
+  \path (S1) edge (S2) edge (S3) edge (S4) edge (S7);
+  \path (S2) edge (S3) edge (S5);
+  \path (S3) edge (S4);
+  \path (S4) edge (S6);
+  \path (S5) edge (S6);
+\end{tikzpicture}
+\end{center}
+
+C'est un graphe d'ordre 7, déterminer $\gamma$.
+
+L'algorithme permet de colorier en au plus 3 couleurs, $\gamma \leq 3$. Or le graphe admet un sous-graphe complet d'ordre 3 $\mathcal{G}'$ qui nécessite, à lui seul, 3 couleurs donc :
+\begin{align*}
+&\gamma \geq 3 \\
+3 \geq &\gamma \\
+\text{donc} \quad &\gamma = 3
+\end{align*}
+\end{exemple}
+
+\chapter{Généralités sur les matrices}
+
+\section{Notion de matrice}
+
+\subsection{Définition}
+
+\begin{definition}[matrice]
+Une matrice de taille $n \times p$ est un tableau de nombre réels à $n$ lignes et $p$ colonnes.
+\end{definition}
+
+\begin{exemple}
+$A =
+\begin{pmatrix}
+2 & -3 & \sqrt{7} \\
+-1 & 0 & 4
+\end{pmatrix}
+$ est une matrice de taille $2 \times 3$, 2 lignes et 3 colonnes.
+\end{exemple}
+
+\begin{definition}[coefficients d'une matrice]
+Les nombres dans la matrice sont appelés les coefficients et sont notés $a_{i j}$ où $i$ représente la ligne et $j$ la colonne.
+\begin{align*}
+i &= \{ 1 ; \ldots n \} & j &= \{ 1 ; \ldots p \} \\
+i &\in \llbracket 1 ; n \rrbracket & j &\in \llbracket 1 ; p \rrbracket
+\end{align*}
+L'ensemble de tous les coefficients de la matrice est noté $(a_{i j}) = A$.
+\begin{equation*}
+A =
+\begin{pmatrix}
+  a_{1 1} & a_{1 2} & a_{1 3} & \cdots & a_{1 p} \\
+  a_{2 1} & a_{2 2} & a_{2 3} & \cdots & a_{2 p} \\
+  \vdots \\
+  a_{n 1} & a_{n 2} & a_{n 3} & \cdots & a_{n p}
+\end{pmatrix}
+= (a_{i j})
+\end{equation*}
+\end{definition}
+
+\begin{definition}[matrice ligne]
+Lorsque $n = 1$, on dit que $A$ est une matrice ligne.
+\end{definition}
+
+\begin{exemple}
+$A =
+\begin{pmatrix}
+1 & -3 & 4
+\end{pmatrix}$ est une matrice ligne à 3 colonnes.
+\end{exemple}
+
+\begin{definition}[matrice colonne]
+Lorsque $p = 1$, on dit que $A$ est une matrice colonne, formée d'une seule colonne.
+\end{definition}
+
+\begin{exemple}
+$A =
+\begin{pmatrix}
+-2 \\ 0 \\ 7 \\ 3
+\end{pmatrix}$ est une matrice colonne à 4 lignes.
+\end{exemple}
+
+\begin{definition}[matrice carrée]
+Lorsque $n = p$, on dit que la matrice $A$ est une matrice carrée d'ordre $n$.
+\end{definition}
+
+\begin{definition}[matrice nulle]
+Lorsque tous les coefficients de la matrice sont nuls, on dit que $A$ est la matrice nulle. On écrit $A = 0$.
+\end{definition}
+
+\begin{definition}[coefficients diagonaux]
+Pour une matrice carrée les coefficients $(a_{i i})$ sont appelés les coefficients diagonaux, appartenant à la diagonale.
+\end{definition}
+
+\begin{exemple}
+\begin{equation*}
+A =
+\begin{pmatrix}
+  1 & 2 & 3 \\
+  0 & 7 & 4 \\
+  -1 & 8 & 2
+\end{pmatrix}
+\end{equation*}
+$A$ est une matrice carrée d'ordre 3. Les coefficients $a_{1 1} = 1$, $a_{2 2} = 7$ et $a_{3 3} = 2$ sont les coefficients de la diagonale.
+\end{exemple}
+
+\begin{definition}[matrice diagonale]
+On dit qu'une matrice est diagonale si tous les coefficients sont nuls sauf lorsque $i=j$.
+\end{definition}
+
+\begin{exemple}
+\begin{equation*}
+A =
+\begin{pmatrix}
+  1 & 0 & 0 \\
+  0 & 2 & 0 \\
+  0 & 0 & 3
+\end{pmatrix}
+\end{equation*}
+\end{exemple}
+
+\begin{definition}[matrice identité]
+On appelle matrice identité d'ordre $n$ la matrice diagonale dont les coefficients de la diagonale sont égaux à $1$. On la note ${Id}_{n}$.
+\marginpar{Fun fact : cette notation existe pas en fait}
+\end{definition}
+
+\begin{exemple}
+$A =
+\begin{pmatrix}
+1 & 0 \\
+0 & 1
+\end{pmatrix}$ notée ${Id}_2 = I_2$
+\marginpar{$I_2$ existe par contre}
+\end{exemple}
+
+\subsection{\'{E}galité de matrices}
+
+\begin{definition}[matrices égales]
+Ont dit que de matrices $A$ de taille $n \times p$ et $B$ de taille $n \times p$ sont égales si tous les coeffcients à la $i$\textsuperscript{ème} et à la $j$\textsuperscript{ème} colonne de $A$ et de $B$ sont égaux.
+\end{definition}
+
+\begin{exemple}
+Déterminer si possible $x$ tel que $A = B$ avec :
+\begin{align*}
+A &=
+\begin{pmatrix}
+  x & 1 \\
+  -3 & 2x
+\end{pmatrix}
+&
+B &=
+\begin{pmatrix}
+  x^2 - 5 & 1 \\
+  -3 & -x^2 + 3
+\end{pmatrix}
+\end{align*}
+$A$ et $B$ sont deux matrices carrées d'ordre 2.
+\begin{align*}
+A = B &\iff
+\begin{cases}
+  x = x^2 - 5 \\
+  2x = -x^2 + 3
+\end{cases} \\
+&\iff
+\begin{cases}
+  0 = x^2 - x - 5 \qquad \circledast \\
+  x^2 + 2x - 3 = 0 \leftarrow
+  \begin{cases}
+    x_1 = 1 \\
+    x_2 = -3
+  \end{cases}
+\end{cases}
+\end{align*}
+Et $x_1$ et $x_2$ ne sont pas les racines de $\circledast$, donc $A \neq B \quad \forall x \in \mathbb{R}$.
+\end{exemple}
+
+\subsection{Matrice symétrique}
+
+\begin{definition}[matrice symétrique]
+On dit qu'une matrice carrée $A$ est symétrique si $a_{i j} = a_{j i} \quad \forall i, j \in \llbracket 1 ; n \rrbracket^2$.
+\end{definition}
+
+\begin{exemple}
+\begin{equation*}
+A =
+\begin{pmatrix}
+  1 & 4 & 5 & 7 \\
+  4 & 2 & 0 & 1 \\
+  5 & 0 & 3 & 2 \\
+  7 & 1 & 2 & -1
+\end{pmatrix}
+\end{equation*}
+\end{exemple}
+
+\section{Opérations sur les matrices}
+
+\subsection{Définition}
+
+\begin{definition}[somme de matrices]
+Soit $A$ et $B$ 2 matrices de taille $n \times p$ ayant pour coefficients respectifs $a_{i j}$ et $b_{i j}$. On appelle somme des matrices $A$ et $B$, notée $A + B$ la matrice $C$, de taille $n \times p$ telle que les coefficients de $C$, notés $c_{i j} = a_{i j} + b_{i j}$.
+\end{definition}
+
+\begin{exemple}
+\begin{equation*}
+\begin{aligned}
+  A &=
+  \begin{pmatrix}
+    1 & 2 & -1 \\
+    0 & 3 & 5
+  \end{pmatrix} \\
+  + \quad B &=
+  \begin{pmatrix}
+    2 & 5 & 4 \\
+    3 & -1 & 2
+  \end{pmatrix}
+  \\  \cline{1-2}
+  = \quad C &=
+  \begin{pmatrix}
+    3 & 7 & 3 \\
+    3 & 2 & 7
+  \end{pmatrix}
+\end{aligned}
+\end{equation*}
+$A$ et $B$ sont de taille $2 \times 3$ dont on peut effectuer $A + B = C$.
+\end{exemple}
+
+\begin{definition}[produit d'une matrice par un réel]
+Soit $A = (a_{i j})$ et $\lambda \in \mathbb{R}$. On appelle produit de la matrice $A$ par le nombre réel $\lambda$, la matrice $\lambda A$ dont les coefficients sont égaux à $\lambda a_{i j}$.
+\end{definition}
+
+\begin{exemple}
+\begin{equation*}
+3A = 3 \times A =
+\begin{pmatrix}
+  3 & 6 & -3 \\
+  0 & 9 & 15
+\end{pmatrix}
+\end{equation*}
+\end{exemple}
+
+\begin{remarque}
+L'ensemble des matrices est stable par combinaison linéaire.
+\end{remarque}
+
+\subsection{Propriétés}
+
+\begin{propriete}
+Soient $A$, $B$ et $C$ 3 matrices de même taille. Soient $\lambda$ et $\mu$ deux réels non nuls. Alors :
+\begin{flalign}
+A + B &= B + A & \text{Commutativité de $+$ dans l'ensemble des matrices} \\
+A + (B + C) &= (A + B) + C & \text{Associativité} \\
+1 \times A = A \times 1 &= A \\
+(\lambda + \mu) A &= \lambda A + \mu A \\
+\lambda (A + B) &= \lambda A + \lambda B
+\end{flalign}
+\end{propriete}
+
+\subsection{Opposée d'une matrice}
+
+\begin{definition}[opposée d'une matrice]
+On appelle opposée de $A$ la matrice $-1 A = - A$ telle que pour tous $i, k \in \llbracket 1 ; n \rrbracket \, \text{et} \, \llbracket 1 ; p \rrbracket$ $-A$ contient les coefficients $- a_{i j}$.
+\end{definition}
+
+\begin{exemple}
+\begin{align*}
+A &=
+\begin{pmatrix}
+  1 & 5 & 3 \\
+  2 & 0 & -1
+\end{pmatrix}
+&
+-A &=
+\begin{pmatrix}
+  -1 & -5 & -3 \\
+  -2 & 0 & 1
+\end{pmatrix}
+\end{align*}
+\end{exemple}
+
+\begin{propriete}
+Ainsi $A - B = A + (- B)$.
+\end{propriete}
+
+\subsection{Produit de 2 matrices}
+
+\subsubsection{Cas des matrices lignes et colonnes}
+
+\begin{definition}[produit d'une matrice ligne et d'une matrice colonne]\mbox{}\\
+Soit $L =
+\begin{pmatrix}
+l_{1 1} & l_{1 2} & l_{1 3} & \cdots & l_{1 p}
+\end{pmatrix}$ une matrice ligne à $p$ colonnes.
+\\
+Soit $C =
+\begin{pmatrix}
+c_{1 1} \\ c_{2 1} \\ c_{3 1} \\ \vdots \\ c_{p 1}
+\end{pmatrix}$ une matrice colonne à $p$ lignes.
+\\
+Alors le produit $L \times C$ est le nombre réel défini par :
+\begin{align*}
+L \times C &=
+\begin{pmatrix}
+  l_{1 1} & l_{1 2} & l_{1 3} & \cdots & l_{1 p}
+\end{pmatrix} \times
+\begin{pmatrix}
+  c_{1 1} \\ c_{2 1} \\ c_{3 1} \\ \vdots \\ c_{p 1}
+\end{pmatrix} \\
+&= l_{1 1} \times c_{1 1} + l_{1 2} \times c_{2 1} + l_{1 3} \times c_{3 1} + \cdots + l_{1 p} \times c_{p 1} \\
+&= \sum_{k = 1}^{p} l_{1 k} \times c_{k 1}
+\end{align*}
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{align*}
+A &=
+\begin{pmatrix}
+  1 & 2 & -3
+\end{pmatrix}
+& B &=
+\begin{pmatrix}
+  3 \\ 0 \\ 1
+\end{pmatrix}
+\end{align*}
+\begin{align*}
+A \times B &=
+\begin{pmatrix}
+  1 & 2 & -3
+\end{pmatrix} \times
+\begin{pmatrix}
+  3 \\ 0 \\ 1
+\end{pmatrix} \\
+&= 1 \times 3 + 2 \times 0 + -3 \times 1 \\
+&= 3 - 3 + 0 \\
+A \times B &= 0
+\end{align*}
+\end{exemple}
+
+\begin{remarque}
+Aucune des deux matrices $A$ et $B$ n'est nulle et pourtant, $A \times B = 0$ !
+\end{remarque}
+
+\begin{remarque}
+On peut effectuer $A \times B$ mais pas $B \times A$.
+\end{remarque}
+
+\subsubsection{Cas général}
+
+\begin{definition}[produit de deux matrices]
+Si $A$ est une matrice de taille $m \times n$ et $B$ est une matrice de taille $n \times p$, alors le produit $A \times B = AB$ est la matrice $C = (c_{i j})$ de taille $m \times p$ où le coefficient $c_{i j}$ est égal à :
+\begin{equation*}
+c_{i j} = \sum_{k = 1}^n a_{i k} \times b_{k j} \qquad \text{où} \,
+\begin{cases}
+  i \in \llbracket 1 ; m \rrbracket \\
+  j \in \llbracket 1 ; p \rrbracket
+\end{cases}
+\end{equation*}
+\end{definition}
+
+\begin{exemple}\mbox{}
+\begin{align*}
+A &: 2 \times 3 & B &: 3 \times 7 \\
+A \times B &= (2 \times \underbrace{3) \times (3} \times 7) & B \times A &= (3 \times \underbrace{7) \times (2}_{7 \neq 2} \times 3)
+\end{align*}
+\end{exemple}
+
+\begin{exemple}\mbox{}
+\begin{align*}
+A &=
+\begin{pmatrix}
+  2 & -1 & 3 \\
+  4 & 0 & 1
+\end{pmatrix}
+& B &=
+\begin{pmatrix}
+  -1 & 4 \\
+  2 & 5
+\end{pmatrix} \\
+A \times B &= (2 \times \underbrace{3) \times (2}_{\neq} \times 2)
+& B \times A &= (2 \times \underbrace{2) \times (2}_{= \, \checkmark} \times 3)
+\end{align*}
+\begin{equation*}
+\begin{array}{r l}
+  &
+  \begin{pmatrix}
+    2 & -1 & 3 \\
+    4 & 0 & 1
+  \end{pmatrix} \\
+  \begin{pmatrix}
+    -1 & 4 \\
+    2 & 5
+  \end{pmatrix} &
+  \begin{pmatrix}
+    14 & 1 & 1 \\
+    24 & -2 & 11
+  \end{pmatrix}
+\end{array}
+\end{equation*}
+\end{exemple}
+
+\subsubsection{Propriétés du produit de matrices}
+
+Quelque soient les matrices $A$, $B$, $C$ et $\lambda \in \mathbb{R}$. En supposant que les produits et les sommes soient possibles on à les propriétés suivantes :
+
+\begin{propriete}[associativité]
+\[
+(A \times B) \times C = A \times (B \times C) = A \times B \times C
+\]
+\end{propriete}
+
+\begin{propriete}[distributivité]
+\[
+A \times (B + C) = A \times B + A \times C
+\]
+\end{propriete}
+
+\begin{propriete}[bilinéarité]
+\[
+(\lambda A) \times B = A \times \lambda B = \lambda (A \times B)
+\]
+\end{propriete}
+
+\begin{propriete}
+\[
+I \times A = A \times I = A \qquad \text{où $I$ est la matrice identité.}
+\]
+\end{propriete}
+
+\begin{notation}
+Soit $k \in \mathbb{N}^*$, et $A \in \mathscr{M}_n (\mathbb{R})$.
+\[
+A^k = \underbrace{A \times A \times A \times A \times \cdots \times A}_{\text{$k$ fois}}
+\]
+\end{notation}
+
+\section{Inverse de matrices}
+
+\subsection{Définition}
+
+\begin{definition}[matrice inversible]
+Soit $A \in \mathscr{M}_n (\mathbb{R})$. On dit que $A$ est inversible lorsqu'il existe une matrice $B \in \mathscr{M}_n (\mathbb{R})$ telle que
+\[
+A \times B = B \times A = I_n
+\]
+\end{definition}
+
+\begin{notation}
+On notera $B = A^{-1}$.
+\end{notation}
+
+\end{document}

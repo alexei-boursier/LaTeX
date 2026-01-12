@@ -1,0 +1,2345 @@
+[
+  {
+    "id": "-DDtOQxr7J_rmqE03o06x",
+    "name": "hpdftex.def",
+    "path": "/.texlyre_cache/__tex/hpdftex.def",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 50630,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "-N2xNjhGW_iETCBBOhSzj",
+    "name": "svg.sty",
+    "path": "/.texlyre_cache/__tex/svg.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 38814,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "-O_ul7_AM1XNC48i79axu",
+    "name": "pgfsysprotocol.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfsysprotocol.code.tex",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 1896,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "-QcBxsY6aZhzvTwUzMBFj",
+    "name": "pgfmathfunctions.round.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.round.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 3379,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "-S8eZw1OpHrN-wSSfh8uU",
+    "name": "pgfcoreshade.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoreshade.code.tex",
+    "type": "file",
+    "lastModified": 1768259002741,
+    "size": 35249,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "-qtJn09GCiQqDBZM6e3fv",
+    "name": "pgfmathfunctions.base.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.base.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 10157,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "0LA7tjJDYnNK42FOWF8yo",
+    "name": "csquotes.def",
+    "path": "/.texlyre_cache/__tex/csquotes.def",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 20661,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "0Z0EEzLIEDNTAGIsyb3ed",
+    "name": "kvoptions.sty",
+    "path": "/.texlyre_cache/__tex/kvoptions.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 22520,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "0_H3nqcvXbIQTWdL5ftUV",
+    "name": "pgfsys-pdftex.def",
+    "path": "/.texlyre_cache/__tex/pgfsys-pdftex.def",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 12603,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "0dl4Eq0Jgm9y2yciGUoPo",
+    "name": "txtbabel.def",
+    "path": "/.texlyre_cache/__tex/txtbabel.def",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 5220,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "0qBaKiD3-pja38oMXC-7z",
+    "name": "bigintcalc.sty",
+    "path": "/.texlyre_cache/__tex/bigintcalc.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 40635,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "1lWeuL22DVzNI6zir_iYJ",
+    "name": "graphicx.sty",
+    "path": "/.texlyre_cache/__tex/graphicx.sty",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 9067,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "1oxsFOnCaHWM6GGIQ6AGG",
+    "name": "pgfutil-latex.def",
+    "path": "/.texlyre_cache/__tex/pgfutil-latex.def",
+    "type": "file",
+    "lastModified": 1768259002728,
+    "size": 6286,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "2icT-nQJg2S56uSTHVfxx",
+    "name": "kvsetkeys.sty",
+    "path": "/.texlyre_cache/__tex/kvsetkeys.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 13807,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "2mK-aOH2rxom59pHR9HHE",
+    "name": "rm-lmr10.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr10.tfm",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 11868,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "2n1pATlflKolra3NYmJZT",
+    "name": "cmr12.tfm",
+    "path": "/.texlyre_cache/__tex/cmr12.tfm",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 1288,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "3K-qGJGc2vfZmNfuHyJSe",
+    "name": "eucal.sty",
+    "path": "/.texlyre_cache/__tex/eucal.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 1354,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "4781GoR11hwOfp0ErmpyM",
+    "name": "trimspaces.sty",
+    "path": "/.texlyre_cache/__tex/trimspaces.sty",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 1380,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "4ApxChYJz3Xr_3jw8LRs4",
+    "name": "lmsy10.tfm",
+    "path": "/.texlyre_cache/__tex/lmsy10.tfm",
+    "type": "file",
+    "lastModified": 1768259002754,
+    "size": 1308,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "4GWAGJzstvUoUnw8d6dTM",
+    "name": "pgfrcs.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfrcs.code.tex",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 4494,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "4jddvsIk0GURSi2rkYZoV",
+    "name": "rm-lmr6.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr6.tfm",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 11836,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "4vj0Ax73HxOJu4jnuB-ye",
+    "name": "color.sty",
+    "path": "/.texlyre_cache/__tex/color.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 7107,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "5ADk8NW2EBZ74wscIGYCU",
+    "name": "amsopn.sty",
+    "path": "/.texlyre_cache/__tex/amsopn.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 4116,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "5Xk1bjElFle8IfbKRTdRT",
+    "name": "csquotes.cfg",
+    "path": "/.texlyre_cache/__tex/csquotes.cfg",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 7068,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "5YzWC32FcRL15rBvJAmhs",
+    "name": "rm-lmr5.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr5.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 11804,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "5dur1moFdrc4UyyjkRtZV",
+    "name": "main.tex",
+    "path": "/main.tex",
+    "type": "file",
+    "lastModified": 1768258990787,
+    "size": 4013,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "5e-qbwKcve0LmK8wLIdLQ",
+    "name": "pdftexcmds.sty",
+    "path": "/.texlyre_cache/__tex/pdftexcmds.sty",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 19963,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "5xhXEZCRzWclWoCCfXRhb",
+    "name": "__work",
+    "path": "/.texlyre_src/__work",
+    "type": "directory",
+    "lastModified": 1768259002674
+  },
+  {
+    "id": "6HC2Z4Zbd8i9EhK1GHz2K",
+    "name": "hycolor.sty",
+    "path": "/.texlyre_cache/__tex/hycolor.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 17914,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "6g0agMBJlnRz4G2ZKQafA",
+    "name": "pgfmathparser.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathparser.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 36526,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "6sYL9qJN85RCr4Srs2iOw",
+    "name": "pgfsys-common-pdf.def",
+    "path": "/.texlyre_cache/__tex/pgfsys-common-pdf.def",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 5546,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "6yFI2-O3OnzavYPniqcba",
+    "name": "sfbx1200.pfb",
+    "path": "/.texlyre_cache/__tex/sfbx1200.pfb",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 140176,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "6yfIvydIiuBP1c3pom6Z8",
+    "name": "etoolbox.sty",
+    "path": "/.texlyre_cache/__tex/etoolbox.sty",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 45259,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "70rVJqThxQnjsOgdJL8FN",
+    "name": "lmr10.pfb",
+    "path": "/.texlyre_cache/__tex/lmr10.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 119235,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "720dJ2hXWMiqS-G035dlc",
+    "name": "sfrm1000.pfb",
+    "path": "/.texlyre_cache/__tex/sfrm1000.pfb",
+    "type": "file",
+    "lastModified": 1768259002765,
+    "size": 138258,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "76kEZLCfq5QKc8qzxrcK1",
+    "name": "xparse.sty",
+    "path": "/.texlyre_cache/__tex/xparse.sty",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 81717,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "7V_xmZamMxAmOhrIPh0y-",
+    "name": "pgfcore.sty",
+    "path": "/.texlyre_cache/__tex/pgfcore.sty",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 410,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "7Y0IWeLyC3-CZqkI3sE4Y",
+    "name": "nameref.sty",
+    "path": "/.texlyre_cache/__tex/nameref.sty",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 13244,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "85xxrvKEd9Blc9D0BMxeM",
+    "name": "pgfcomp-version-0-65.sty",
+    "path": "/.texlyre_cache/__tex/pgfcomp-version-0-65.sty",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 21013,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "8WP-BFz9SKIRm5kEYTjmc",
+    "name": "pgfcoretransparency.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoretransparency.code.tex",
+    "type": "file",
+    "lastModified": 1768259002741,
+    "size": 8842,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "8y18gyVga-c6x4Xpek7NZ",
+    "name": "ecrm1000.tfm",
+    "path": "/.texlyre_cache/__tex/ecrm1000.tfm",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "9-eFhLveetBSUovVEqqH-",
+    "name": "ec-lmr7.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmr7.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 12064,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "94KdP6cFm7yuE38tw0qRG",
+    "name": "color.cfg",
+    "path": "/.texlyre_cache/__tex/color.cfg",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 1213,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "97pNlmkxnBk4_81CnD-Yl",
+    "name": "pd1enc.def",
+    "path": "/.texlyre_cache/__tex/pd1enc.def",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 14134,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "98CH07hok78q1beysUufp",
+    "name": "stmaryrd.sty",
+    "path": "/.texlyre_cache/__tex/stmaryrd.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 11080,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "9Cje_6tlVr499xh4YEGqE",
+    "name": "pgfutil-common-lists.tex",
+    "path": "/.texlyre_cache/__tex/pgfutil-common-lists.tex",
+    "type": "file",
+    "lastModified": 1768259002728,
+    "size": 7250,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "9XfMXvEP8TKJ57WZYcNKJ",
+    "name": "babel.def",
+    "path": "/.texlyre_cache/__tex/babel.def",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 87344,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "AIsEyZZhld_GjfEr8YexU",
+    "name": "ecrm1440.tfm",
+    "path": "/.texlyre_cache/__tex/ecrm1440.tfm",
+    "type": "file",
+    "lastModified": 1768259002763,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "AMk-iXe9Vb9QyxjHG4YDU",
+    "name": "auxhook.sty",
+    "path": "/.texlyre_cache/__tex/auxhook.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 3935,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "AbXm6vnpi5d_2JgpZykuI",
+    "name": "pgfmathutil.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathutil.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 8471,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "AthALzG4aCVAWi35onriH",
+    "name": "tikzlibrarypositioning.code.tex",
+    "path": "/.texlyre_cache/__tex/tikzlibrarypositioning.code.tex",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 3937,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "AtwxIc6uSTaUz3qeAeQIY",
+    "name": "pgfmathfunctions.comparison.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.comparison.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 3865,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "B292V3JHeCdP9GjMuJfZ6",
+    "name": "microtype.cfg",
+    "path": "/.texlyre_cache/__tex/microtype.cfg",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 24293,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "CJguEraFkcws_ZxEgyh9u",
+    "name": "pgf.cfg",
+    "path": "/.texlyre_cache/__tex/pgf.cfg",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 926,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "CRriI97e5wHAw52q2SNzo",
+    "name": "iftex.sty",
+    "path": "/.texlyre_cache/__tex/iftex.sty",
+    "type": "file",
+    "lastModified": 1768259002724,
+    "size": 6902,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "CdFly7Vt7Oa_BcEtXfeF1",
+    "name": "pgfint.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfint.code.tex",
+    "type": "file",
+    "lastModified": 1768259002733,
+    "size": 3063,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "D3zAKtVxl9u7JpoBclSNk",
+    "name": "ec-lmr12.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmr12.tfm",
+    "type": "file",
+    "lastModified": 1768259002752,
+    "size": 12092,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "DOTJy2X3kzozbQOgABc1m",
+    "name": "lasy6.tfm",
+    "path": "/.texlyre_cache/__tex/lasy6.tfm",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 520,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "DTgeyBx8cBk_0qUy6NeO3",
+    "name": "pgfmathfunctions.integerarithmetics.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.integerarithmetics.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 3177,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "EF0XgsZ-Vrv_6HrgJFAUn",
+    "name": "ecxc1440.tfm",
+    "path": "/.texlyre_cache/__tex/ecxc1440.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 3072,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "EbL-JV7JkCl5dcaxaHG67",
+    "name": "omslmsy.fd",
+    "path": "/.texlyre_cache/__tex/omslmsy.fd",
+    "type": "file",
+    "lastModified": 1768259002754,
+    "size": 805,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "FI34uEK9UOIKFcPEwFfS3",
+    "name": "pgfcoretransformations.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoretransformations.code.tex",
+    "type": "file",
+    "lastModified": 1768259002734,
+    "size": 21989,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "FmXtEm453R3kL8hV4nVrY",
+    "name": "rm-lmr8.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr8.tfm",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 11864,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "FtT2_J_Ksj2VeyQGJP0PN",
+    "name": "__output",
+    "path": "/.texlyre_src/__output",
+    "type": "directory",
+    "lastModified": 1768259002673
+  },
+  {
+    "id": "GFQrfGbVP_ImP0Y-QsnXG",
+    "name": "pgfcoreimage.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoreimage.code.tex",
+    "type": "file",
+    "lastModified": 1768259002741,
+    "size": 6948,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "GMN1mP5prdFItR1MQEtsp",
+    "name": "lm-ec.enc",
+    "path": "/.texlyre_cache/__tex/lm-ec.enc",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 2375,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "GNn5gE5__LZ8Zo95U5Tez",
+    "name": "bitset.sty",
+    "path": "/.texlyre_cache/__tex/bitset.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 33961,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "GV6CGq7aP1MKwq4GfKXRx",
+    "name": "cmsy10.tfm",
+    "path": "/.texlyre_cache/__tex/cmsy10.tfm",
+    "type": "file",
+    "lastModified": 1768259002762,
+    "size": 1124,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "GXhRN_CYTalDuYEZXAG5R",
+    "name": "lmr12.pfb",
+    "path": "/.texlyre_cache/__tex/lmr12.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 113634,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "GttWmPZi7qMiHnXLkvb6G",
+    "name": "pgfcorepathusage.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorepathusage.code.tex",
+    "type": "file",
+    "lastModified": 1768259002733,
+    "size": 21302,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "H4pABx8xP9NqDIOxJOskm",
+    "name": "ts1-lmr10.tfm",
+    "path": "/.texlyre_cache/__tex/ts1-lmr10.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 1556,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "HWIF_Mi9Ksj5Ttm0AUgtF",
+    "name": "lmro10.pfb",
+    "path": "/.texlyre_cache/__tex/lmro10.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 131205,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "HvbKIttuVDmO_hvQzyfWl",
+    "name": "cmmi6.tfm",
+    "path": "/.texlyre_cache/__tex/cmmi6.tfm",
+    "type": "file",
+    "lastModified": 1768259002762,
+    "size": 1512,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "I96h2_RYI8ALA0NiY99VJ",
+    "name": "lmodern.sty",
+    "path": "/.texlyre_cache/__tex/lmodern.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 1606,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "IKqcgRO_LeEKy8w5OLEjn",
+    "name": "amsthm.sty",
+    "path": "/.texlyre_cache/__tex/amsthm.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 12604,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "IQuBLcy_eSAPR18bIwqpN",
+    "name": "lmr7.pfb",
+    "path": "/.texlyre_cache/__tex/lmr7.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 121145,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "J0a4eCOLEyKnBt3djGavN",
+    "name": "pdftex.map",
+    "path": "/.texlyre_cache/__tex/pdftex.map",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 4770781,
+    "mimeType": "application/json",
+    "isBinary": false
+  },
+  {
+    "id": "JfViBBSB81x0VDSf0pXxV",
+    "name": "pgfcoreobjects.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoreobjects.code.tex",
+    "type": "file",
+    "lastModified": 1768259002738,
+    "size": 2544,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "Jk3wxjKZV4ewM51Preu5Q",
+    "name": "pgfmathfunctions.basic.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.basic.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 28176,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "Jno0b3E6QiYExZQuyllJz",
+    "name": "ecrm1200.tfm",
+    "path": "/.texlyre_cache/__tex/ecrm1200.tfm",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "JtJ9tG2Z0k_yLiJfc2wlz",
+    "name": "lmr17.pfb",
+    "path": "/.texlyre_cache/__tex/lmr17.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 119752,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "K-DCMXZGp2Fo7Ok-_oK11",
+    "name": "pgfsys.sty",
+    "path": "/.texlyre_cache/__tex/pgfsys.sty",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 443,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "K1XhAYOHJQn6IL7pZr1aG",
+    "name": "sfrm1728.pfb",
+    "path": "/.texlyre_cache/__tex/sfrm1728.pfb",
+    "type": "file",
+    "lastModified": 1768259002765,
+    "size": 131438,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "K75DMChvschGCLv0Xp0LQ",
+    "name": "ot1lmr.fd",
+    "path": "/.texlyre_cache/__tex/ot1lmr.fd",
+    "type": "file",
+    "lastModified": 1768259002752,
+    "size": 1880,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "KFIEQaQeHDz8thKSbAY-u",
+    "name": "tikzlibraryquotes.code.tex",
+    "path": "/.texlyre_cache/__tex/tikzlibraryquotes.code.tex",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 3931,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "KIVCBDhDAY-NBDYCi46Nc",
+    "name": "lipsum.ltd.tex",
+    "path": "/.texlyre_cache/__tex/lipsum.ltd.tex",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 98047,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "KkTPj8X2G4qGCz8vB6eAY",
+    "name": "omxlmex.fd",
+    "path": "/.texlyre_cache/__tex/omxlmex.fd",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 566,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "L2N3G13htZHPi2stnsRRr",
+    "name": "tcrm1000.tfm",
+    "path": "/.texlyre_cache/__tex/tcrm1000.tfm",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 1536,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "L3wMPikfNpshY40hGdFrz",
+    "name": "amsgen.sty",
+    "path": "/.texlyre_cache/__tex/amsgen.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 4161,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "L6ADVds0ZrG5aLQLTqtBi",
+    "name": "pgfmodulematrix.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmodulematrix.code.tex",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 21201,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "LDx4HNDduMQrO_SjwlJ1_",
+    "name": "graphics.sty",
+    "path": "/.texlyre_cache/__tex/graphics.sty",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 16932,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "MEOKBSoDHtFylR_jhbH_Z",
+    "name": "main.pdf",
+    "path": "/.texlyre_src/__output/main.pdf",
+    "type": "file",
+    "lastModified": 1768259002677,
+    "size": 113952,
+    "mimeType": "application/pdf",
+    "isBinary": true
+  },
+  {
+    "id": "MFz-jrjugRHfONixH8DIP",
+    "name": "__dvi",
+    "path": "/.texlyre_cache/__dvi",
+    "type": "directory",
+    "lastModified": 1768259002675
+  },
+  {
+    "id": "MS08xfPnb5ovrpNwLTfBu",
+    "name": "ecbx1200.tfm",
+    "path": "/.texlyre_cache/__tex/ecbx1200.tfm",
+    "type": "file",
+    "lastModified": 1768259002763,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "Mpt1cwr9MyuLatHKwVMsI",
+    "name": "swiftlatexpdftex.fmt",
+    "path": "/.texlyre_cache/__tex/swiftlatexpdftex.fmt",
+    "type": "file",
+    "lastModified": 1768259002722,
+    "size": 10360227,
+    "mimeType": "application/octet-stream",
+    "isBinary": true
+  },
+  {
+    "id": "N0ebwxjyXzWyFM6tFKGM0",
+    "name": "amssymb.sty",
+    "path": "/.texlyre_cache/__tex/amssymb.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 13829,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "N4Lo0Pp-mB4owVvMv6FPq",
+    "name": "pgfcoregraphicstate.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoregraphicstate.code.tex",
+    "type": "file",
+    "lastModified": 1768259002734,
+    "size": 6038,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "N5u3vd8HTSMg5eTb9QGgH",
+    "name": "pdfescape.sty",
+    "path": "/.texlyre_cache/__tex/pdfescape.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 19007,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "NB61TJYXpn6WhpP3RSu10",
+    "name": "pgfcore.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcore.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 992,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "ND8DpUHwOQxoL0P3xLFem",
+    "name": "ecrm1728.tfm",
+    "path": "/.texlyre_cache/__tex/ecrm1728.tfm",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "NdB9CjLyJmPEXEfe9M1pq",
+    "name": "pgfmathfloat.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfloat.code.tex",
+    "type": "file",
+    "lastModified": 1768259002733,
+    "size": 104938,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "NirmSYNtbvjj3oMZKlWin",
+    "name": "amstext.sty",
+    "path": "/.texlyre_cache/__tex/amstext.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 2432,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "O_F1CHu5ggFi52X7apRdG",
+    "name": "lmbx12.pfb",
+    "path": "/.texlyre_cache/__tex/lmbx12.pfb",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 116908,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "PFr_YV12BSURd56c4gWis",
+    "name": "trig.sty",
+    "path": "/.texlyre_cache/__tex/trig.sty",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 3976,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "PM_dXb8mYxQSaSPeX1Jfq",
+    "name": "url.sty",
+    "path": "/.texlyre_cache/__tex/url.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 12796,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "PjZPm2xSjM3st9uIT2e4z",
+    "name": "pgfrcs.sty",
+    "path": "/.texlyre_cache/__tex/pgfrcs.sty",
+    "type": "file",
+    "lastModified": 1768259002728,
+    "size": 325,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Q-pF9aWEv033ZjvbOYNo4",
+    "name": "lmsy10.pfb",
+    "path": "/.texlyre_cache/__tex/lmsy10.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 27863,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "Q4T1ltUjfRCr-HzKt2MkD",
+    "name": "shellesc.sty",
+    "path": "/.texlyre_cache/__tex/shellesc.sty",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 4120,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Q5gL7JRnRUVFnqDgEY__8",
+    "name": "pgfcorearrows.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorearrows.code.tex",
+    "type": "file",
+    "lastModified": 1768259002740,
+    "size": 43820,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "QJWqdwgX_poPzYkDYPGaQ",
+    "name": "french.ldf",
+    "path": "/.texlyre_cache/__tex/french.ldf",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 68260,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "QheYDtc7NmulyDzDrljXg",
+    "name": "pgfsys.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfsys.code.tex",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 60269,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "QybJqW5T5M4E8wpK2NcFP",
+    "name": "main.log",
+    "path": "/.texlyre_src/__output/main.log",
+    "type": "file",
+    "lastModified": 1768259002677,
+    "size": 1217,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "RBDlaLMk8JqBuGa89u7pC",
+    "name": "xcolor.sty",
+    "path": "/.texlyre_cache/__tex/xcolor.sty",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 55589,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "RCeDf0Hah_aONOO3AEof5",
+    "name": "pgfutil-common.tex",
+    "path": "/.texlyre_cache/__tex/pgfutil-common.tex",
+    "type": "file",
+    "lastModified": 1768259002728,
+    "size": 28309,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "RLLQihC69HiAHgqIRN-hN",
+    "name": "sfbx1440.pfb",
+    "path": "/.texlyre_cache/__tex/sfbx1440.pfb",
+    "type": "file",
+    "lastModified": 1768259002765,
+    "size": 135942,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "RebMky-7rks4vezIJcgc3",
+    "name": "lmmi7.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi7.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 1528,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "Rmc-j2KqQghjrAUnj1wCI",
+    "name": "pgfkeys.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfkeys.code.tex",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 36815,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "RvbrVBUSeyrJnTMxt2rjI",
+    "name": "sfrm1200.pfb",
+    "path": "/.texlyre_cache/__tex/sfrm1200.pfb",
+    "type": "file",
+    "lastModified": 1768259002765,
+    "size": 136101,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "SBDu2xlZSlNe6SKrRlpJg",
+    "name": "hyperref.sty",
+    "path": "/.texlyre_cache/__tex/hyperref.sty",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 238752,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "T4prRCU9VHEw_tLRCTr2c",
+    "name": "lmmi5.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi5.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 1508,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "TCVfe3i1vLHRzLfFdWvtn",
+    "name": "graphics.cfg",
+    "path": "/.texlyre_cache/__tex/graphics.cfg",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 1224,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "TFCLFC5MVQHYd9owsCOF0",
+    "name": "ec-lmr17.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmr17.tfm",
+    "type": "file",
+    "lastModified": 1768259002751,
+    "size": 12156,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "TJNXeJGHfKn5YniP-gDvb",
+    "name": "pgfmathfunctions.random.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.random.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 7787,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "Td4LV0ebGNXBPEqBpjv7p",
+    "name": "expl3.sty",
+    "path": "/.texlyre_cache/__tex/expl3.sty",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 4381,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "U4RIkAHf1ruu_gtbXcIHG",
+    "name": "cmmi8.tfm",
+    "path": "/.texlyre_cache/__tex/cmmi8.tfm",
+    "type": "file",
+    "lastModified": 1768259002761,
+    "size": 1520,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "U7hvzqm6JlHbJcN_9EFRX",
+    "name": "size10.clo",
+    "path": "/.texlyre_cache/__tex/size10.clo",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 8446,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "UHtepIQU88n9GhmcS2glW",
+    "name": "amsmath.sty",
+    "path": "/.texlyre_cache/__tex/amsmath.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 85660,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "UoNVBs5ffQFhxvUiFotWq",
+    "name": "sfxc1440.pfb",
+    "path": "/.texlyre_cache/__tex/sfxc1440.pfb",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 110801,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "VNjsoJGd7B-Nc5MRg4r7y",
+    "name": "tikz.sty",
+    "path": "/.texlyre_cache/__tex/tikz.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 339,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "VhV8Cpoa4VEoUcOshlIWj",
+    "name": "bk10.clo",
+    "path": "/.texlyre_cache/__tex/bk10.clo",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 8286,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Vi61AOwW-y6OBF8-BiwcZ",
+    "name": "lipsum.sty",
+    "path": "/.texlyre_cache/__tex/lipsum.sty",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 18060,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Vtm38yqdRx0IYMoAE0e9g",
+    "name": "pgfmoduleshapes.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmoduleshapes.code.tex",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 43259,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "VtrGlgtBiJuOsqbkPIZCM",
+    "name": "pgfmathcalc.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathcalc.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 13391,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "VwEYCNmOpPSnR7xz12Y1l",
+    "name": "ltxcmds.sty",
+    "path": "/.texlyre_cache/__tex/ltxcmds.sty",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 18552,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Vwmjv7T5UnWt5tWyYBKf_",
+    "name": "pgfmath.sty",
+    "path": "/.texlyre_cache/__tex/pgfmath.sty",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 306,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "W-wZF4TUV1R1jIfsF8LpR",
+    "name": "lm-rm.enc",
+    "path": "/.texlyre_cache/__tex/lm-rm.enc",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 2327,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "WX5abeQo0hXavg3ozdEJh",
+    "name": "pgfcorelayers.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorelayers.code.tex",
+    "type": "file",
+    "lastModified": 1768259002741,
+    "size": 4883,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "WZ5zfuhQI8rO14OQoiyah",
+    "name": "etexcmds.sty",
+    "path": "/.texlyre_cache/__tex/etexcmds.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 7734,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "W_zaqltNIs4pqMkkpzQy7",
+    "name": "pgflibraryplothandlers.code.tex",
+    "path": "/.texlyre_cache/__tex/pgflibraryplothandlers.code.tex",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 32995,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "WiDr2ltqmODbgiiAKodb2",
+    "name": "scrlfile.sty",
+    "path": "/.texlyre_cache/__tex/scrlfile.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 17699,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "X2zj7l-9QuCz53f0tRcbs",
+    "name": "pdftex.def",
+    "path": "/.texlyre_cache/__tex/pdftex.def",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 17334,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "X43JmzrCE-CkUcGNQ94Fy",
+    "name": "__tex",
+    "path": "/.texlyre_cache/__tex",
+    "type": "directory",
+    "lastModified": 1768259002674
+  },
+  {
+    "id": "XDNlPUju4e4Y3yG9IRLaD",
+    "name": "pgffor.sty",
+    "path": "/.texlyre_cache/__tex/pgffor.sty",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 348,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "Xg25vmQ4OED4AzIC0APcH",
+    "name": "t1lmr.fd",
+    "path": "/.texlyre_cache/__tex/t1lmr.fd",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 1865,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "XmcXmqYD9O6IrBLI_Lzs2",
+    "name": "pgfcorescopes.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorescopes.code.tex",
+    "type": "file",
+    "lastModified": 1768259002734,
+    "size": 20726,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "YE_9tvuc3AiS3ba0yY8a0",
+    "name": "pgfmath.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmath.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 521,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "YFDumZrWl_rZnlUBnF1XL",
+    "name": "pgfcorepoints.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorepoints.code.tex",
+    "type": "file",
+    "lastModified": 1768259002733,
+    "size": 33335,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "YJmpPv96Pgb7-BDorekvR",
+    "name": "sfbx1000.pfb",
+    "path": "/.texlyre_cache/__tex/sfbx1000.pfb",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 145408,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "YnTzaL0VbDqtCt7tltzhs",
+    "name": "l3backend-pdfmode.def",
+    "path": "/.texlyre_cache/__tex/l3backend-pdfmode.def",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 25404,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "YsdpoSGUsv0OECyP5bUNV",
+    "name": "pgfcorepathconstruct.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorepathconstruct.code.tex",
+    "type": "file",
+    "lastModified": 1768259002733,
+    "size": 44189,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "YumORESgnrWMJXQTxvOS8",
+    "name": "lmmi8.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi8.tfm",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 1520,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "Z69w0uZ2saBqARNML8lLx",
+    "name": "scrbase.sty",
+    "path": "/.texlyre_cache/__tex/scrbase.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 94593,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ZHoqombaSSoa8Q-PwrB7L",
+    "name": "lmsy7.tfm",
+    "path": "/.texlyre_cache/__tex/lmsy7.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 1304,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "ZN3dpQcbkUHI5ieYoPDff",
+    "name": "letltxmacro.sty",
+    "path": "/.texlyre_cache/__tex/letltxmacro.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 5766,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ZtTh9JncRPjXHjRq__6-8",
+    "name": "cmsy10.pfb",
+    "path": "/.texlyre_cache/__tex/cmsy10.pfb",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 32569,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "_UBgMNJ0RdMoo2wuFO2pF",
+    "name": "pgfkeysfiltered.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfkeysfiltered.code.tex",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 37439,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "_ZRlgeaMRWrml3oDZyIoi",
+    "name": "tikzlibrarytopaths.code.tex",
+    "path": "/.texlyre_cache/__tex/tikzlibrarytopaths.code.tex",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 11544,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "a3A9wWoN7HOrJe3_D_vED",
+    "name": "lmmi12.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi12.tfm",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 1524,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "a4jFLBjS68ir3BV0366I_",
+    "name": "pgfcomp-version-1-18.sty",
+    "path": "/.texlyre_cache/__tex/pgfcomp-version-1-18.sty",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 989,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "cGO9Pv9dPK9H4HL9m9mgO",
+    "name": "ulem.sty",
+    "path": "/.texlyre_cache/__tex/ulem.sty",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 15682,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "cVyKRbtXKVY2Q8FqhCn6l",
+    "name": ".texlyre_cache",
+    "path": "/.texlyre_cache",
+    "type": "directory",
+    "lastModified": 1768259002674
+  },
+  {
+    "id": "e4IMnnAaiT1WQQu06zNQ7",
+    "name": "ec-lmbx12.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmbx12.tfm",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 12088,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "eAWf1E1pTT0oMnjhlWOPm",
+    "name": "atveryend.sty",
+    "path": "/.texlyre_cache/__tex/atveryend.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 19336,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "eCBHkFm_3aMW1DswBqDoN",
+    "name": "amsbsy.sty",
+    "path": "/.texlyre_cache/__tex/amsbsy.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 2211,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "eE4qDUWSfjDDKnudauva8",
+    "name": "csquotes.sty",
+    "path": "/.texlyre_cache/__tex/csquotes.sty",
+    "type": "file",
+    "lastModified": 1768259002745,
+    "size": 62507,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ehYiclsD6Mo17yrtjm_XC",
+    "name": "pgfmoduleplot.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmoduleplot.code.tex",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 16121,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "fUDKyG20okwaohgll84qG",
+    "name": "cmmi12.tfm",
+    "path": "/.texlyre_cache/__tex/cmmi12.tfm",
+    "type": "file",
+    "lastModified": 1768259002761,
+    "size": 1524,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "fVsZYcfrttNH4zXEWW7Sc",
+    "name": "babel.sty",
+    "path": "/.texlyre_cache/__tex/babel.sty",
+    "type": "file",
+    "lastModified": 1768259002724,
+    "size": 18844,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "f_ofM1xB9RtJBAKbChD_K",
+    "name": "pgf.sty",
+    "path": "/.texlyre_cache/__tex/pgf.sty",
+    "type": "file",
+    "lastModified": 1768259002727,
+    "size": 1090,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "fpiEdjIm8WG7uy5v48uWE",
+    "name": "gettitlestring.sty",
+    "path": "/.texlyre_cache/__tex/gettitlestring.sty",
+    "type": "file",
+    "lastModified": 1768259002751,
+    "size": 8371,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "fvDqV4E7zXN1Rwu3kerkZ",
+    "name": "ec-lmr10.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmr10.tfm",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 12056,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "g8RoFcU72vqVUBDcMjTfh",
+    "name": "pgfmathfunctions.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.code.tex",
+    "type": "file",
+    "lastModified": 1768259002731,
+    "size": 9054,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "g9YjDWKzT9xHOgGWtYAVs",
+    "name": "cmr8.tfm",
+    "path": "/.texlyre_cache/__tex/cmr8.tfm",
+    "type": "file",
+    "lastModified": 1768259002761,
+    "size": 1292,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "gDlxwxezykcml7MIrfMfz",
+    "name": "lmex10.tfm",
+    "path": "/.texlyre_cache/__tex/lmex10.tfm",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 992,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "hiMb7fzv_IXMyMRufNjCw",
+    "name": "book.cls",
+    "path": "/.texlyre_cache/__tex/book.cls",
+    "type": "file",
+    "lastModified": 1768259002722,
+    "size": 23147,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "iCNinMrUQsxribmgjOrOs",
+    "name": "refcount.sty",
+    "path": "/.texlyre_cache/__tex/refcount.sty",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 9878,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "iXVvwdk7BY2wkw7IU-8n4",
+    "name": "article.cls",
+    "path": "/.texlyre_cache/__tex/article.cls",
+    "type": "file",
+    "lastModified": 1768259002760,
+    "size": 20023,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "iYIXQMF9_JYzxQL9LDgph",
+    "name": "rm-lmr7.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr7.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 11852,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "iw4NgNKkvL1H2-ezVjwTx",
+    "name": "uniquecounter.sty",
+    "path": "/.texlyre_cache/__tex/uniquecounter.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 7008,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ixiXXnywB-Q27wXzLipsY",
+    "name": "mt-cmr.cfg",
+    "path": "/.texlyre_cache/__tex/mt-cmr.cfg",
+    "type": "file",
+    "lastModified": 1768259002751,
+    "size": 22870,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "jA2_o_NeqDCKop3vY5yuE",
+    "name": "transparent.sty",
+    "path": "/.texlyre_cache/__tex/transparent.sty",
+    "type": "file",
+    "lastModified": 1768259002750,
+    "size": 4155,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "jYWSaSJ-HeLqqcxgdJxyh",
+    "name": "infwarerr.sty",
+    "path": "/.texlyre_cache/__tex/infwarerr.sty",
+    "type": "file",
+    "lastModified": 1768259002746,
+    "size": 8356,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "kLnpglcR5vQNdvwZARXyH",
+    "name": "lmsy8.tfm",
+    "path": "/.texlyre_cache/__tex/lmsy8.tfm",
+    "type": "file",
+    "lastModified": 1768259002754,
+    "size": 1304,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "kMnB7QVK5nDZXxOXUj7jx",
+    "name": "microtype.sty",
+    "path": "/.texlyre_cache/__tex/microtype.sty",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 71539,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "kQYhgRhJwFoXbS_x94Xsm",
+    "name": "atbegshi.sty",
+    "path": "/.texlyre_cache/__tex/atbegshi.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 24708,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "kkyfx3_0y5u1QUOsC9jpT",
+    "name": "rm-lmr12.tfm",
+    "path": "/.texlyre_cache/__tex/rm-lmr12.tfm",
+    "type": "file",
+    "lastModified": 1768259002752,
+    "size": 11888,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "klAj7_fw_LIEptexyhAAL",
+    "name": ".texlyre_src",
+    "path": "/.texlyre_src",
+    "type": "directory",
+    "lastModified": 1768259002673
+  },
+  {
+    "id": "kqFl3mNpm2ZOyMIVJij7w",
+    "name": "intcalc.sty",
+    "path": "/.texlyre_cache/__tex/intcalc.sty",
+    "type": "file",
+    "lastModified": 1768259002748,
+    "size": 31769,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "kwdz_h9TftfXbkzXIsguu",
+    "name": "ts1lmr.fd",
+    "path": "/.texlyre_cache/__tex/ts1lmr.fd",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 1912,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "l_WFtYWg3j5GIgJ9FHoWn",
+    "name": "geometry.sty",
+    "path": "/.texlyre_cache/__tex/geometry.sty",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 41601,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ldsBYlMo1CHDBy2EHk3kL",
+    "name": "cm-super-ts1.enc",
+    "path": "/.texlyre_cache/__tex/cm-super-ts1.enc",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 2900,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "ln5EU_qeGSbzesvz7rYt7",
+    "name": "lmbx7.pfb",
+    "path": "/.texlyre_cache/__tex/lmbx7.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 119461,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "m-w-BzLN-AGjYCBG0teCI",
+    "name": "pgfcoreexternal.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcoreexternal.code.tex",
+    "type": "file",
+    "lastModified": 1768259002741,
+    "size": 19324,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "mSKUL7XUTXIwGt2aLtokD",
+    "name": "pgfcorepathprocessing.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorepathprocessing.code.tex",
+    "type": "file",
+    "lastModified": 1768259002740,
+    "size": 17311,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "mgD69vbnEi7tW939eeCJw",
+    "name": "lmmi10.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi10.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 1528,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "n7uCs3KT8Bcrc9nKqVOSN",
+    "name": "tikz.code.tex",
+    "path": "/.texlyre_cache/__tex/tikz.code.tex",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 187592,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "n9yVUOQhc2P1cMS7Bfget",
+    "name": "lm-mathsy.enc",
+    "path": "/.texlyre_cache/__tex/lm-mathsy.enc",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 2840,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "nPuA4Ao7S_EvlSLGeF-2z",
+    "name": "cmsy8.tfm",
+    "path": "/.texlyre_cache/__tex/cmsy8.tfm",
+    "type": "file",
+    "lastModified": 1768259002762,
+    "size": 1120,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "ni0Q3rbdKfFjEEcFCvejO",
+    "name": "microtype-pdftex.def",
+    "path": "/.texlyre_cache/__tex/microtype-pdftex.def",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 49144,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "nxOZ9ZU6gb5yHD1MsToLU",
+    "name": "pgfcorequick.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorequick.code.tex",
+    "type": "file",
+    "lastModified": 1768259002734,
+    "size": 2965,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "o7sfOGI42d7R8PI4GdOxR",
+    "name": "lm-ts1.enc",
+    "path": "/.texlyre_cache/__tex/lm-ts1.enc",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 3031,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "oMsoBGlfpbYeGRAVrnIS8",
+    "name": "ec-lmbx7.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmbx7.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 12072,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "ozG4N17yi1n-5BlVNA6bt",
+    "name": "pgfmathfunctions.trigonometric.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.trigonometric.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 92405,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "pB3Nj2VfO_GqBl1lRSBKK",
+    "name": "lmsy5.tfm",
+    "path": "/.texlyre_cache/__tex/lmsy5.tfm",
+    "type": "file",
+    "lastModified": 1768259002756,
+    "size": 1296,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "pBbDQJArivWdHnQMYkOiL",
+    "name": "ec-lmcsc10.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmcsc10.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 11276,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "pI4kGCrfPj6GvCoQ54lja",
+    "name": "pgfkeys.sty",
+    "path": "/.texlyre_cache/__tex/pgfkeys.sty",
+    "type": "file",
+    "lastModified": 1768259002743,
+    "size": 274,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "pPJBTw4lpFxizYzCrtG_Y",
+    "name": "scalefnt.sty",
+    "path": "/.texlyre_cache/__tex/scalefnt.sty",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 1360,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "pXtQjOI5tZyVN41fb-9sZ",
+    "name": "supp-pdf.mkii",
+    "path": "/.texlyre_cache/__tex/supp-pdf.mkii",
+    "type": "file",
+    "lastModified": 1768259002751,
+    "size": 71627,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "poWuIv_pSCz0KQZRuMDGD",
+    "name": "ifvtex.sty",
+    "path": "/.texlyre_cache/__tex/ifvtex.sty",
+    "type": "file",
+    "lastModified": 1768259002724,
+    "size": 1057,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "pthBIfekUCPSNiUAe3cCk",
+    "name": "amsfonts.sty",
+    "path": "/.texlyre_cache/__tex/amsfonts.sty",
+    "type": "file",
+    "lastModified": 1768259002726,
+    "size": 5949,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "q1b-CXX8mK7gBBbDFXnQq",
+    "name": "pgfcorepatterns.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorepatterns.code.tex",
+    "type": "file",
+    "lastModified": 1768259002742,
+    "size": 9690,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "qI3_qLV_ulO0Q3l298-Pu",
+    "name": "cmr6.tfm",
+    "path": "/.texlyre_cache/__tex/cmr6.tfm",
+    "type": "file",
+    "lastModified": 1768259002761,
+    "size": 1300,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "qZQJdk5dZtrrd1UfPoLOZ",
+    "name": "pgf.revision.tex",
+    "path": "/.texlyre_cache/__tex/pgf.revision.tex",
+    "type": "file",
+    "lastModified": 1768259002729,
+    "size": 465,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "qty8bQf3eDOjO-mbZ4RaZ",
+    "name": "omllmm.fd",
+    "path": "/.texlyre_cache/__tex/omllmm.fd",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 888,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "rxgQRbjCoYaSLpH9187w4",
+    "name": "lmcsc10.pfb",
+    "path": "/.texlyre_cache/__tex/lmcsc10.pfb",
+    "type": "file",
+    "lastModified": 1768259002759,
+    "size": 116427,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "sELuJK2w-yUFJ7V-H0lWN",
+    "name": "lmmi6.tfm",
+    "path": "/.texlyre_cache/__tex/lmmi6.tfm",
+    "type": "file",
+    "lastModified": 1768259002753,
+    "size": 1512,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "spNuBlb232PwNjnJdMQqW",
+    "name": "switch.def",
+    "path": "/.texlyre_cache/__tex/switch.def",
+    "type": "file",
+    "lastModified": 1768259002724,
+    "size": 15529,
+    "mimeType": "text/plain",
+    "isBinary": false
+  },
+  {
+    "id": "tieQ2p-R1Se2T49BZP7g7",
+    "name": "ec-lmbx10.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmbx10.tfm",
+    "type": "file",
+    "lastModified": 1768259002755,
+    "size": 12076,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "uVHVN2ikY-n5auSkDmVCs",
+    "name": "lmbx10.pfb",
+    "path": "/.texlyre_cache/__tex/lmbx10.pfb",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 121021,
+    "mimeType": "application/x-font-type1",
+    "isBinary": false
+  },
+  {
+    "id": "ufmWoAYj3v86WWieYeAaO",
+    "name": "kvdefinekeys.sty",
+    "path": "/.texlyre_cache/__tex/kvdefinekeys.sty",
+    "type": "file",
+    "lastModified": 1768259002747,
+    "size": 5412,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "uh9Bb4vp7lmu6Tj_jKBGk",
+    "name": "pgfsyssoftpath.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfsyssoftpath.code.tex",
+    "type": "file",
+    "lastModified": 1768259002730,
+    "size": 7778,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "usZqEfHo7XU2zf-Ik8yBL",
+    "name": "ecbx1000.tfm",
+    "path": "/.texlyre_cache/__tex/ecbx1000.tfm",
+    "type": "file",
+    "lastModified": 1768259002764,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "v_J_JFIyQ2aSal8-2zMLH",
+    "name": "everyshi.sty",
+    "path": "/.texlyre_cache/__tex/everyshi.sty",
+    "type": "file",
+    "lastModified": 1768259002728,
+    "size": 3878,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "vyXJZL084nwflLD2vcm3p",
+    "name": "lmsy6.tfm",
+    "path": "/.texlyre_cache/__tex/lmsy6.tfm",
+    "type": "file",
+    "lastModified": 1768259002754,
+    "size": 1300,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "wtnn027JFwnBnR4hAd_hl",
+    "name": "pgffor.code.tex",
+    "path": "/.texlyre_cache/__tex/pgffor.code.tex",
+    "type": "file",
+    "lastModified": 1768259002744,
+    "size": 23777,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "x4DMFlRZFZqvlPAkX9Az6",
+    "name": "pgfmathfunctions.misc.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfmathfunctions.misc.code.tex",
+    "type": "file",
+    "lastModified": 1768259002732,
+    "size": 10925,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "xcOOj48BtHRaSsWJgZUtO",
+    "name": "ecbx1440.tfm",
+    "path": "/.texlyre_cache/__tex/ecbx1440.tfm",
+    "type": "file",
+    "lastModified": 1768259002763,
+    "size": 3584,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "yS2qJCQrltOiqc2RfuqqC",
+    "name": "fontenc.sty",
+    "path": "/.texlyre_cache/__tex/fontenc.sty",
+    "type": "file",
+    "lastModified": 1768259002725,
+    "size": 4947,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "yfpwqbnOFU8vfu1jH2fcn",
+    "name": "keyval.sty",
+    "path": "/.texlyre_cache/__tex/keyval.sty",
+    "type": "file",
+    "lastModified": 1768259002723,
+    "size": 2590,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "z-t1M4MFXCXphLcwFNVeR",
+    "name": "sectsty.sty",
+    "path": "/.texlyre_cache/__tex/sectsty.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 22423,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "zArtYV0jmIkaY8iwpI7uj",
+    "name": "cmsy6.tfm",
+    "path": "/.texlyre_cache/__tex/cmsy6.tfm",
+    "type": "file",
+    "lastModified": 1768259002763,
+    "size": 1116,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "zQatMWn1_X4bbmTq1S8RQ",
+    "name": "rerunfilecheck.sty",
+    "path": "/.texlyre_cache/__tex/rerunfilecheck.sty",
+    "type": "file",
+    "lastModified": 1768259002749,
+    "size": 9715,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "zT68L_x2IxsLYnZ_U9pFS",
+    "name": "ec-lmro10.tfm",
+    "path": "/.texlyre_cache/__tex/ec-lmro10.tfm",
+    "type": "file",
+    "lastModified": 1768259002757,
+    "size": 12196,
+    "mimeType": "application/x-tex-tfm",
+    "isBinary": true
+  },
+  {
+    "id": "zTTGszCR7fsv8BQixJl1h",
+    "name": "pgfcorerdf.code.tex",
+    "path": "/.texlyre_cache/__tex/pgfcorerdf.code.tex",
+    "type": "file",
+    "lastModified": 1768259002742,
+    "size": 5196,
+    "mimeType": "application/x-tex",
+    "isBinary": false
+  },
+  {
+    "id": "zy8syhR5ovvu6qUzoqGfN",
+    "name": "cm-super-t1.enc",
+    "path": "/.texlyre_cache/__tex/cm-super-t1.enc",
+    "type": "file",
+    "lastModified": 1768259002758,
+    "size": 2971,
+    "mimeType": "application/octet-stream",
+    "isBinary": false
+  },
+  {
+    "id": "OuRe2NXhfaw3ajuNr3xZl",
+    "name": "main.pdf",
+    "path": "/main.pdf",
+    "type": "file",
+    "lastModified": 1768258995096,
+    "size": 0,
+    "mimeType": "application/pdf",
+    "isBinary": true,
+    "isDeleted": true
+  }
+]

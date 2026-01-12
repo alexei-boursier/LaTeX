@@ -1,0 +1,568 @@
+\documentclass[oneside]{book}
+% \usepackage{graphicx} % Required for inserting images
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper]{geometry}
+\usepackage{csquotes}
+\usepackage[normalem]{ulem}
+\usepackage{hyperref}
+\usepackage{color}
+\usepackage{sectsty}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{tikz}
+% \usepackage{svg}
+
+\partfont{\color{red}}
+\chapterfont{\color{red}}  % sets colour of chapters
+\sectionfont{\color{red}}  % sets colour of sections
+\subsectionfont{\color{red}}
+
+\def\eme{\textsuperscript{ème}}
+\makeatletter
+\newcommand*{\RN}[1]{\expandafter\@slowromancap\romannumeral #1@}
+\makeatother
+\newcommand{\qt}[2]{\enquote{#2} (ligne~#1)}
+\newcommand{\rf}[2]{\rfa{#1} : \rft{#2}}
+\newcommand{\rft}[1]{\textit{\uline{#1}}}
+\newcommand{\rfa}[1]{\textsc{#1}}
+
+\newcommand{\EU}[0]{\'{E}tats-Unis}
+
+\newcommand{\Acte}[2]{acte \RN{#1}, scène #2}
+\newcommand{\Auteur}[1]{\textsc{#1}}
+\newcommand{\Titre}[1]{\textit{\uline{#1}}}
+\newcommand{\Oeuvre}[2]{\Auteur{#1}, \Titre{#2}}
+\newcommand{\Partie}[3]{\Oeuvre{#1}{#2}, #3}
+\newcommand{\OeuvreActe}[4]{\Oeuvre{#1}{#2}, \Acte{#3}{#4}}
+
+\let\OLDsubparagraph\subparagraph
+\renewcommand{\subparagraph}[1]{\OLDsubparagraph{#1}}
+
+% \newcommand{\Frame}[1]{
+%     \subparagraph{}
+%     \noindent{\framebox[\dimexpr\textwidth-4\parindent\relax]{
+%     \noindent{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule-4\parindent}{
+%     #1
+%     }}}
+% } \par}
+\newcommand{\Frame}[2]{
+  \noindent
+  \paragraph{#1}\mbox{}\\
+  \noindent
+  \framebox[\textwidth]{
+    \begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule}  % width of the minipage
+      #2
+    \end{minipage}
+  }
+}
+
+\def\signed #1{{\leavevmode\unskip\nobreak\hfil\penalty50\hskip2em
+    \hbox{}\nobreak\hfil(#1)%
+\parfillskip=0pt \finalhyphendemerits=0 \endgraf}}
+
+\newsavebox\mybox
+\newenvironment{aquote}[1]
+{\savebox\mybox{#1}
+\begin{quote}}
+  {\signed{\usebox\mybox}
+\end{quote}}
+
+\newcommand{\ZeroRoman}[1]{% 0 + \Roman
+  \ifcase\value{#1}\relax 0\else% Chapter 0
+\Roman{#1}\fi}% All other chapters
+\renewcommand\thesection{\ZeroRoman{section}}
+\renewcommand\thesubsection{{\thesection} / \arabic{subsection})}
+
+% https://tex.stackexchange.com/a/746482
+{\rmfamily} % force reading in the font description file so T1+lmr is declared
+\DeclareFontShape{T1}{lmr}{bx}{sc}{<-> ssub * cmr/bx/sc}{}
+
+\makeatletter
+\let\@@marginpar\marginpar
+\renewcommand{\marginpar}[1]{\@@marginpar{\raggedright #1}}
+\makeatother
+
+\title{Géographie}
+\author{Terminale A}
+\date{2025-2026}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\marginpar{\raggedright Les notes dans la marge sont des commentaires et ne font pas partie du cours.}
+
+\part{Mers et océans au c{\oe}ur de la mondialisation}
+
+\chapter[Mers et océans]{Mers et océans : vecteurs essentiels de la mondialisation}
+
+\setcounter{secnumdepth}{0}
+\section{Introduction}
+
+\subsection{Accroche}
+
+\begin{itemize}
+\item La Terre est aussi appelée la <<~planète bleue~>>
+\item Les mers et océans représentent 71~\% de la surface Terre et 97~\% de l'eau disponible
+\item Ces espaces présentent donc de nombreux enjeux qui leur octroient un rôle majeur dans la mondialisation
+\end{itemize}
+
+\subsubsection{Citation}
+
+Selon Walter Raleigh, <<~Qui tient la mer tient le commerce du monde ; qui tient le commerce tient la richesse ; qui tient la richesse du monde tient le monde lui-même~>>.
+
+\paragraph{Analyse} Le contrôle des espaces maritimes permet par la projection de la puissance d'assurer aux états leur sécurité au delà des frontières terrestres. Le contrôle de leurs espaces maritimes près mais également loin des côtes devient un enjeu.
+
+\subsection{Définition du sujet}
+
+\subsubsection{Mondialisation}
+
+\paragraph{Selon Claude Lévi} La mondialisation, c'est la fin de la préhistoire du monde : une capacité de pouvoir circuler à l'échelle mondiale, son affirmation comme espace et échelle de référence.
+
+\paragraph{Flux} La mondialisation est un processus d'accroissement et d'accumulation de flux qui lui sont essentiels et qui mettent en réseau les territoires dans le cadre de la DIPP (Division Internationale des Processus de Production).
+
+\paragraph{Inégalités} C'est un catalyseur d'inégalités territoriales, entre les centres et les périphéries par exemple.
+
+\paragraph{Mers et océans} Ils jouent un rôle important pour les flux matériels, dont 90~\% passent par les mers et océans.
+
+\subsubsection{Océan}
+
+\paragraph{La division des océans (2013)} Les terres émergées représentent 29~\% de la planète, tandis que les océans en représentent 71~\% : 3~\% pour l'Antarctique, 15~\% pour l'Indien, 18~\% pour l'Atlantique, et 35~\% pour le Pacifique.
+
+\paragraph{Définition} Un océan est une vaste étendue d'eau séparant les continents et qui s'étend sur plusieurs zones climatiques. Une mer est plus petite et souvent comprise dans un continent.
+
+\paragraph{Rappels} Historiquement, il existait des thalassocraties comme celle d'Athènes en Antiquité --- la ligue de Délos --- ou encore l'économie-monde des britanniques au \RN{19}\textsuperscript{ème} siècle.
+
+\paragraph{De nos jours} Le mers et océans sont appelés le 6\textsuperscript{ème} continent ou la <<~nouvelle frontière~>>. Ils ont un rôle clé dans la croissance économique car ils recèlent d'importantes ressources stratégiques. Ils suscitent la convoitise car on cherche à les exploiter. Ce sont des espaces aussi fragilisés par les activités humaines.
+
+\subsection{Problématique}
+
+\begin{itemize}
+\item De quelle façon la mondialisation influe-t-elle sur la géostratégie des mers et océans ?
+\item Dans quelle mesure la géostratégie des mers et océans est-elle révélatrice de la hiérarchie des puissances dans la mondialisation ?
+\end{itemize}
+
+\subsection{\'{E}tude de cas p. 358--359 : le Détroit de Malacca}
+
+\setcounter{secnumdepth}{3}
+
+\begin{description}
+\item[Définition de détriut] Passage maritime restreint entre deux terres faisant communiquer deux étendues marines
+\item[Situation] Entre les océans Indien et Pacifique
+\item[Détroit et plus spécialement le <<~virage~>> de Singapour] Porte de l'Extrême-Orient
+\item[\'{E}tude détroit de Malacca] Comprendre les enjeux d'appropriation, d'exploitation, de liberté de circulation...
+\end{description}
+
+\paragraph{Problématique} Pourquoi le Détroit de Malacca est-il un axe stratégique de l'économie mondiale à toutes les échelles ?
+
+\subsubsection{Un passage stratégique majeur et un vecteur essentiel de la mondialisation}
+
+Ce passage étroit constitue un goulet d'étranglement : un passage stratégique dans le domaine des transports mais de faible taille. Ici le détroit est étroit, peu profond, et limite la capacité des navires. \\
+C'est aussi un hub portuaire : il attire et redistribue les flux.
+
+\paragraph{Une <<~porte océane~>>}
+\begin{itemize}
+\item Superficie : 700 km de longueur et 45 km de largeur
+\item 30~\% du commerce mondial
+\item 90~\% du commerce mondial de la Chine
+\item 2/3 des flux mondiaux de pétrole et de gaz
+\item 100\,000 navires par an
+\item Singapour : 2\textsuperscript{ème} plus grand port mondial de conteneurs
+\item Actes de piraterie répertoriés : 14 (2015), 30 (2019)
+\end{itemize}
+Des hydrocarbures y sont aussi transportés, comme le pétrole et le gaz. 300 navires le traversent par jour. Shangaï est un des plus grands ports mondiaux de conteneurs.
+
+\subparagraph{Un traffic de conteneurs toujours plus important} De 5\,000\,000 EVPs dans les années 1990, on est passés à un traffic d'autour 50\,000\,000 EVPs à la fin des années 2010. Un EVP désigne un conteneur, ils ont été inventés par Malcolm McLean en 1956 pour diminuer les temps de chargement grâce à une taille unique. L'acronyme EVP veut dire \'{E}quivalent Vingt Pieds, car ils mesurent 20 pieds de long par 8,5 de haut par 8 de large. Il existe aussi des 2EVP de 40 pieds de long.
+
+\subparagraph{Les principaux flux de pétrole et de gaz mondiaux, pétroliers, méthaniers} Le transit de pétrole en 15 ans est passé de 400\,000\,000 à 600\,000\,000 tonnes. Un barril de pétrole mesure 159 litres, soit 42 gallons de 3,8~L. Pour le transport on parle en tonnes.
+
+\paragraph{Un système portuaire complexe, des enjeux de sécurité} Il n'y a pas qu'un seul point de passage : il y a des radars, des sémaphores, des bouées... de l'autre côté il y a plusieurs ports et hubs.
+
+\paragraph{Le projet de canal de Kra, une solution à l'engorgement du détroit ?} Il permetterait de raccourcir le trajet de plus de 1\,200 km en traversant la Thaïlande, mais pose de fortes tensions géopolitiques. Il couperait l'isthme --- un bras de terre étroit entre deux étendues maritimes --- de Kra en Thaïlande. Par rapport à la fréquentation du détroit, il y a projet de construire ce canal de 150 km. Un autre projet consiste à passer par le détroit de la Sonde entre Sumatra et Java.
+
+\subsubsection{Un espace de tensions : entre différents acteurs}
+
+Les tentatives d'appropriation du détroit de Malacca par l'Indonésie et la Malaysie au lendemain de l'indépendance ont aussi échoué et cristallisé les enjeux géopolitiques de la Guerre Froide. \`{A} la suite de la convention de Genève de 1958, les gouvernements indonésien et malaysien étendent la limite de leurs eaux territoriales à 12 milles nautiques (22,2 km). Le détroit de Malacca, dont la largeur est inférieure à 20 milles nautiques dans sa partie la plus étroite, se trouve donc recouvert par les eaux nationales des deux pays, menaçant la libre circulation maritime. Le 19 novembre 1971, les deux gouvernements décident conjointement que le détroit de Malacca n'est pas un détroit international, mais ils autorisent son franchissement par des navires étrangers en vertu du principe de passage innocent.
+
+\par Cependant, en pleine période de Guerre Froide, la fermeture potentielle d'un détroit porte atteinte au déploiement des flottes navales et donc au maintien de l'équilibre des puissances militaires dans un monde bipolarisé. Les Américains et les Soviétiques s'accordent donc sur le principe de la libre circulation, lors de la 3\textsuperscript{ème} Conférence des Nations Unies sur le droit de la mer en 1974, et dénoncent les tentatives de mainmise\ldots
+
+\paragraph{Itinéraire 2 p. 359}
+
+\subparagraph{RQP} Pourquoi le détroit de Malacca est-il un axe stratégique de l'économie mondiale à toutes les échelles ?
+
+\chapter[La France : une puissance maritime ?]{
+Question spécifique sur la France\\
+La France : une puissance maritime ?
+}
+
+\setcounter{section}{-1}
+\section{Introduction}
+
+\paragraph{Accroche} En 1534 Jacques Cartier a voyagé vers le Nord de l'Amérique. Au début du \RN{17}\textsuperscript{ème} siècle Richelieu regrette que le roi ne se tourne pas d'avantage vers la mer et ne valorise pas l'ouverture maritime de la France, alors que d'autres pays sont beaucoup plus tournés vers les mers et océans.
+
+\subparagraph{Accroche pp. 408--409} La France a une présence scientifique dans les mers et océans.
+
+\paragraph{Cadre spatio-temporel} Aujourd'hui la France dispose d'atouts considérables hérités de son ancien empire colonial : les DROM, les COM et les TAAF ; ils sont surnomés <<les confettis de l'empire>>. Ces atouts sont valorisés : la France possède la deuxième (potentiellement première) ZEE mondiale, or dans l'économie mondiale maritimisée la gestion, l'exploitation mais aussi la protection des espaces maritimes constitue un enjeu majeur de puissance.
+
+\paragraph{Définition du sujet} Pour être qualifiée de puissance maritime il faut être présent dans les espaces marins, avoir des flottes militaires, faire du commerce maritime, être capable de protéger ses espaces maritimes, mais aussi que la mer ait une place dans l'économie.
+
+\paragraph{Problématique} La France est-elle une puissance maritime ?
+
+\section{Un immense domaine maritime source de puissance}
+
+\subsection{Une France métropolitaine ouverte sur quatres façades maritimes}
+
+\paragraph{La France métropolitaine est un finisterre ouvert sur 4 espaces maritimes} Par sa localisation géographique, la France est un finisterre --- un territoire qui est la fin d'un plus vaste territoire. On a donc 4 façades : Manche Est - Mer du Nord, Nord Atlantique - Manche Ouest, Sud Atlantique, et Méditerranée. Ces façades sont structurées par des ports, dont les plus importants sont des ZIPs. Pour la France métropolitaine, ces façades représentent environ 5\,800\,km.
+
+\paragraph{Les ports métropolitains, des ZIPs mondiales} Les principales ZIPs sont Marseille-Fos, Le Havre, Dunkerque, et Saint-Nazaire. Ces passages sont des interfaces avec le système économique mondial, et les ports sont soumis à une concurrence mondiale très rude. Le Havre est le principal port de conteneurs français, mais reste loin des autres ports de la Northern Range (Rotterdam et Hambourg).
+
+\paragraph{Ces ports sont insuffisemment connectés au reste du pays} Les ports français souffrent d'une intermodalité --- une capacité à changer de moyen de transport --- insuffisante. Il y a tout de même une partie des infrastructures : des quais avec des darses (bassins), comme la n°1 de Fos-sur-Mer qui fait 5km. Mais la connexion avec l'Hinterland (l'arrière-pays) reste difficile comparé aux autres ports qui sont connectés à la partie la plus riche de l'Europe.
+
+\subsection{La France, deuxième ZEE du monde avec de multiples ressources}
+
+\paragraph{La France a une grande ZEE ultramarine active} Au total la France a 18\,000\,km de littoraux dont 5\,800 en France métropolitaine. Dans les territoires ultramarins les populations et les activités sont d'avantage tournées vers la mer. La France dispose de 11\,000\,000\,km\textsubscript{2} de ZEE, celle-ci s'étend aux Caraïbes, à l'Altantique, au Pacifique...
+
+\paragraph{Cette ZEE est définie de manière légale} La ZEE de la France lui vient du droit de la mer. Elle est définie dans le droit international après Montego Bay\marginpar{Montégaubet}. Elle se place devant l'Australie mais derrière les \'{E}tats-Unis.
+
+\paragraph{Elle dispose de territoire ultramarins autonomes} Les territoires ultramarins ont différent status : les DROM (Départements et Régions d'Outre-Mer) incluent la Guadeloupe, la Guyane, la Réunion, et Mayotte --- qui est d'ailleurs le 101\textsuperscript{ème} département français. Ils fonctionnent comme des régions en France métropolitaine, avec des conseils régionaux et départementaux.
+
+\paragraph{Des territoires d'outre-mer à l'autonomie différente} Les DROM-COM donnent à la France la plupart de sa ZEE, mais ils ont des statuts différents et particuliers :
+\begin{description}
+\item[DROM] Départements et Régions d'Outre-Mer
+\item[COM] Saint-Pierre et Miquelon, Wallys et Futuna.
+\item[POM] La Nouvelle Calédonie et les TAAFs ont un autre statut de pays d'outer-mer, avec plus d'autonomie même si la France exploite leur ZEEs.
+\end{description}
+
+\paragraph{La France veut étendre sa ZEE, créant ainsi des contestations} La ZEE française est aussi à l'origine de contestations, et ce d'abord avec la France qui demande à ce qu'elle soit élargie.
+
+\subparagraph{Le program EXTRAPLAC (EXTension RAisonnée du PLAteau Continental)} C'est un projet et programme français pour explorer les fonds marins et déposer des demandes d'extension à la CNUDM --- en effet, on peut étendre une ZEE jusqu'au talus, c'est à dire au maximum 350 milles marins ; c'est le travail d'ingénieurs cartographes. Les dossiers sont déponsés à la Commision des Limites du Plateau Continental, ce qui consiste en un investissement conséquent.
+
+\subparagraph{La France a déjà étendu sa ZEE} La France a étendu sa ZEE en Guyane, au large de la Martinique et de la Guadeloupe (8\,000\,km\textsuperscript{2}), et au large de la Nouvelle-Calédonie (76\,000\,km\textsuperscript{2}). Dans les îles Kerguélen, elle a augmenté de 423\,000\,km\textsuperscript{2}. Au total 575\,000\,km\textsuperscript{2} ont été ajoutés, et une extension est attentée en Polynésie (1\,000\,000\,km\textsuperscript{2}).
+
+\paragraph{\'{E}tude de cas : les îles éparses, entre oubli et convoitises (pp. 420--421)} Les îles \'{E}parses représentent 600\,000\,km\textsuperscript{2} de ZEE, avec des ressources de pêche, d'hydrocarbures et de minerais, ainsi que le contrôle du canal du Mozambique, passage entre les côtes africaines et malgaches.
+
+La France affirme une présence militaire de quelques dizaines de soldates permanents, ravitaillés de la Réunion. Le président y est aussi allé en visite. Enfin elle y opère régulièrement des expéditions scientifiques.
+
+Madabascar et les Comores revendiquent les \^{I}les \'{E}parses, considérant que la France est trop loing. Ils pourraient ainsi élargir leurs ZEE.
+
+\subparagraph{Question de synthèse} Les îles \'{E}parses sont un enjeu de puissance à cause des bases présentes et du contrôle maritime. Mais l'influence de la France est limitée par Madagascar et les Comores, et les populations malgaches rejettent l'influence française.
+
+\paragraph{La France a des ressources maritimes inexploitées} La France possède de nombreuses ressources halieutiques, et elle pourrait développer sa pêche. Elle produit ainsi 550\,000 tonnes de poisson par an, loin par exemple des 15\,000\,000 tonnes de la Chine. On a pourtant des ZEEs extrêmement poissoneuses, surtout dans les régions froides comme vers Saint-Pierre et Miquelon ou dans les TAAFs ; mais la pêche ultramarine reste artisanale.
+
+\paragraph{Elle a aussi des ressources en pétroles inutilisées} Au niveau des hydrocarbures, la France n'a pas vraiment de ressources, mais il y a un potentiel. Il faut tout de même aller les chercher alors que la France cherche à diminuer ses émissions.
+
+\subsection{Une présence française dans les points stratégiques}
+
+\paragraph{Le point d'appui de la marine française} La France a des bases militaires navales en outre-mer, à la Martinique par exemple.
+\begin{itemize}
+\item La marine intervient dans les eaux françaises.
+\item Elle intervient aussi dans les eaux internationales.
+\item Elle fait donc valoir sa <<hard power>> --- fait de contraidnre un autre état --- au delà de sa ZEE.
+\item La protection du domaine maritime dépend de l'AEM, l'Action de l'\'{E}tat en Mer.
+\item Les missions de l'AEM sont de secourir en mer, de servir de police de la pêche, et de lutter conter l'immigration clandestine, le narcotraffic et la pollution.
+\item La marine nationale française a une capacité d'action à l'échelle mondiale.
+\item Elle comprend près de 40\,000 personnes.
+\item Elle est donc la 7\textsuperscript{ème} mondiale.
+\item Elle est déployée sur toutes les mers du globe.
+\item Elle intervient d'abord dans les zones de proximité avec la métropole, puis dans les zones maritimes dont le commandement se trouve dans les territoires ultramarins :
+  \begin{description}
+    \item[Pacifique] Polynésie française
+    \item[Indien] Abu Dahbi aux \'{E}mirats Arabes Unis
+    \item[Antilles-Guyane] Fort-de-France en Martinique
+  \end{description}
+\item Dans le cadre de la Task Force 150 --- une coalition dirigée par les américains qui opère dans l'océan Indien --- la classe Floréal a saisi plusieurs tonnes de cocaïne en 2019.
+\item La France, depuis la Réunion, supervise le canal du Mozambique fréquenté par les supertankers de pétrole.
+\item Elle fait partie de l'opération européeenne Atalante.
+\item Elle combat le narcotraffic aux Caraïbes.
+\end{itemize}
+
+\paragraph{Le 2\textsuperscript{ème} domaine maritime du monde, source de puissance pour la France}
+\begin{description}
+\item[Superficie] 10\,800\,000\,km\textsuperscript{2}
+\item[Localisation] Tous les océans
+\item[Potentiel d'extension] 1\,000\,000\,km\textsuperscript{2}
+\item[Enjeu géostratégique (hard power)] Points d'appui, capacité de projection
+\item[Enjeu économique (hard power)] Ressources multiples : énergie, minerais, pêche
+\item[Enjeu environemental (soft power)] Politique de protection
+\end{description}
+
+\paragraph{La France dispose d'équipement militaire avancé} La marine française est équipée de missiles avec ogives nucléaires, comme le premier sous-marin Le Redoutable. Ils font des missions de 10 semaines et participent à la dissuasion nucléaire. La France a aussi un porte-avion.
+
+\section{Une puissance maritime française qui veut se renforcer}
+
+La puissance peut être hard ou soft, hard désigne le militaire et l'économie.
+
+\subsection{D'importants enjeux économiques : l'économie bleue}
+
+\paragraph{L'économie maritime est source de richesses} L'économie bleue désigne l'ensemble des activités économiques liées aux mers et océans. On veut bleuir l'économie : avoir une croissance durable provenant des secteurs maritimes (en surface) et marins (dans la colonne d'eau). D'après l'Institut National des Statistiques et des \'{E}tudes \'{E}conomiques, les mers et océans constituent des espaces de développement de richesses.
+
+\paragraph{L'économie bleue rapporte en France} En France, en 2012, on avait 450\,000 emplois (500\,000 aujourd'hui) qui dépendaient de la mer. Les activités des mers et océans représentent un peu mois de 300\,000\,000\,000\,€, soit 10\,\% du PIB de la France. En proportion du nombre d'emplois l'économie bleue rapporte deux à trois fois plus que l'automobile.
+
+\paragraph{L'économie bleue crée des emplois} Les activités créant le plus d'emplois sont le tourisme littoral (230\,000 emplois), l'{\dots}
+
+\paragraph{L'économie bleue aux secteurs divers} Cette écomonie se constitue du domaine de la pêche et l'aquaculture, mais aussi de la construction navale, de la production d'énergie (EMR --- \'{E}nergies Maritimes Renouvlables) ou de la recherche (IFReMer).
+
+\paragraph{Les espaces maritimes, une richesse permanente} C'est un espace de ressources majeures : les activités bleues représentent 15\,\% du PIB français, beaucoup plus que l'automobile. Il connaît une croissance dans les années futures avec les ERMs, voire avec les biotechnologies. La France représentent 700\,000 à 800\,000 tonnes de produits de la mer par année.
+
+\paragraph{La pêche française, minoritaire à l'échelle mondiale mais avec des possibilités} \`{A} l'échelle de l'UE (27), la France représente 15\,\% de ce qui est pêché, mais elle reste très loin de la Chine par exemple (20\,000\,000 tonnes, 15\,\% mondial). Ces prises viennent essentiellement de l'Atlantique Nord. Les espaces maritimes des territoires ultramarins ne représentent que 20\,\% de la pêche française, malgré un potentiel de développement : autour de la France métropolitaine, on a des navires-conserves industriels alors que la dans les territoires ultramarins ils sont plus traditionnels.
+
+\paragraph{La France, leader de l'industrie navale} Dans de nombreux autres domaines la France se classe dans le top mondial : par exemple, dans l'industrie de plaisance à Saint Nazaire où l'on fabrique des bateaux de croisière pour des firmes comme Costa et MSC. Le savoir-faire français de pointe est reconnu mondialement, on fabrique aussi des frégates et des sous-marins militaires, ou encore des navires de transport.
+
+\paragraph{La France se développe grâce à la mondialisation} Avec la maritimisation et la mondialisation, la France prend un rôle croissant. Elle possède non seulement des chantiers mais aussi des armateurs comme CMA-CGM --- Compagnie Maritime d'Affrêtement - Compagnie Générale Maritime --- à Marseille (dans le top 3 mondial). Ces armateurs de porte-conteneur assurent le transport et la logistique à quai : chargement, déchargement.
+
+\subsection{Des ports français au c{\oe}ur d'une concurrence internationale très forte}
+
+\paragraph{Les défis des grands ports français à cause de la mondialisation} Les plus grands ports français (ZIPs) sont Dunkerque, Marseille-Fos, Le Havre et Nantes-Saint-Nazaire. Ils doivent relever les défins de la mondialisation de l'économie mondiale en étant présents dans la conteneurisation, et en étant capable d'accueillir des navires toujours plus grands. Mais les ports sont de plus en plus contrôlés par des états étrangers ou des compagnies privées.
+
+\paragraph{Les ports français ont du mal à se développer} En terme de traffic de conteneurs, Marseille devrait être un des plus grands ports de conteneurs, mais se place autour du vingtième rang en Europe face à la concurrence italienne et espagnole. Le Habre, avec le projet Le Havre 2000, voulait construire des bassins plus profonds qui lui ont permi d'atteindre le 7\textsuperscript{ème} rang dans le Northern Range. Il faut toujours investir.
+
+\paragraph{Les industries spécialisées sont remplacées par les traitements sur place} En ce qui concerne les produits pondéreux (pesant lourd), Marseille est spécialisé dans le raffinage du pétrole brut, mais maintenant les pays producteurs raffinent eux-même leur pétrole. Pareil pour le Havre : raffiner soi-même multiplie les bénéfices.
+
+\paragraph{La France dispose quand même de quelques atouts} Le principal atout des ports français est la CGA-CGM, concurrente de Marsk et MSC (Mediterranean Shipping Company). Les ports de pêche s'affirment aussi, les principaux étant Boulogne-sur-Mer et Loraint, les ports de pêche industrielle étant souvent pour l'exportation.
+
+\subsection{Un environement marin au c{\oe}ur de mesures de protection}
+
+\paragraph{Les espaces maritimes font face à de multiples menaces} Les espaces maritimes se retrouvent face à de nombreux problèmes environementaux : menaces sur les littoraux et les environements marins en augmentation, tourisme important. Le littoral méditerranéen, par exemple, fait face à de nombreuses résidences secondaires, alors que dans le sud-ouest atlantique les menaces se reonforcent. Il y a aussi des menaces liées au transport comme les marées noires (Erika en Bretagne).
+
+\paragraph{La France protège le littoral} La France doit relever le défi de gérer l'environnement malgré sa grande ZEE. Elle veut donner l'exemple, c'est pourquoi elle a créé le Conservatoire du Littoral en 1975, qui portège des parcelles sur le littoral en les rachetant. Il y a aussi eu une lio littoral en 1986 pour le protéger et le mettre en valeur, le but étant de tenir compte des menaces naturelles et humaines. Cela a contribué à sanctuariser de nombreux espaces maritimes et littoraux en France pour les protéger des menaces actuelles et anthropiques.
+
+\paragraph{La France protège aussi les espaces marins} On a aussi les Aires Marines Protégées ou AMPs, des espaces maritimes en volume délimités et dans lesquels des mesures de protection de la nature sont déployées. Elles ont été mises en place à partir de 2006, et il y en a 9 principales, par exemple dans la mer d'Iroise à la pointe bretonne, dans le bassin d'Arcachon à l'ouest de Bordeaux, ou au cap Corse.
+
+\paragraph{Les protections françaises sont adaptées à l'espace} Les espaces les plus fragiles constituent des réserves, comme la réserve Cousteau en Guadeloupe.
+
+\section{Conclusion}
+
+$\to$ Schéma page 429
+
+\part{Dynamiques territoriales, coopérations et tensions dans la mondialisation}
+
+\setcounter{chapter}{-1}
+\chapter{Introduction}
+
+$\to$ Manuel p. 438
+
+La ville de Chongqing fait partie du projet de la Chine de devenir la première puissance mondiale en 2049 --- au centenaire de la création de la RPC (République Populaire de Chine) le 1\textsuperscript{er} octobre 1949.
+
+\begin{itemize}
+\item La mondialisation est un processus sélectif qui hérarchise les territoires à différentes échelles.
+\item Les centres s'affirment et les périphéries se dessinent : leurs relations se recomposent constamment.
+\item La mondialisation est un processus qui se caractérie par la mise en relation et l'interdépendance des économies et des sociétés.
+\item Selon Laurent Carroué, c'est un processus géohistorique pluriséculaire qui s'est intensifié au cours de la seconde moitié du \RN{20}\textsuperscript{ème} siècle.
+\item Les acteurs, par leurs stratégies, contribuent à la fois à la recomposition des territoires et à l'évolution des hiérarchies.
+\end{itemize}
+
+\paragraph{Accroche}
+La ville de Chongqing est située à l'intérieur de la Chine, en opposition aux villes littorales comme Shangaï ou encore Beijing (à 50km des côtes). Elle a pour objectif de devenir un pôle de développement, et la ville la plus peuplée du monde.
+\par Actuellement la ville la plus peuplée est Tokyo (45\,000\,000 habitants, contre 35\,000\,000 pour Chongqing), mais la Chine fait venir des gens en agrandissant le territoire de la ville. Pour être présent dans la mondialisation il faut développer des centres : des mégapoles (8\,000\,000 habitants).
+
+\paragraph{Définition du sujet}
+\begin{description}
+\item[Dynamique]
+  Une dynamique est un changement, une évolution, soit positive soit négative. Les dynamiques territoriales étudient les changement en {\oe}uvre dans les localisations des populations et de leurs activités. Si elles sont négatives, on parle de périse : perdre des habitants, ou de déclin : perdre des activités. La croissance peut aussi se renforcer.
+
+  On observe aussi les aménagements et capacités de maîtrise : ici, la Chine veut montrer qu'elle peut maîtriser son territoire. Des manifestations sont par exemple les fronts pionniers, les mutations territoriales, ou les dynamiques de mondialisation.
+\item[Territoire]
+  Le territoire est l'espace approprié par l'homme. On peut définir cette appropriation en 5 étapes :
+  \begin{enumerate}
+    \item Installation
+    \item Délimitation
+    \item Exploitation
+    \item Circulation
+    \item Mode durable de développement
+  \end{enumerate}
+\item[Coopération] Collaboration par une action commune.
+\item[Tensions] Les tensions renvoient à un désaccord, une situation tendue entre des parties ou des acteurs qui défendent leurs intérêts.
+\end{description}
+\marginpar{<<j'ai envie de manger un cactus>>}
+
+\section{\textsc{\'{E}tude de cas.} Les Antilles (Manuel pp. 442--445)}
+
+\begin{enumerate}
+\item
+  Les infrastructures qui permmettent l'ouverture des îles des Caraïbes et des Antilles à la mondalisation sont de deux natures différentes :
+  \begin{itemize}
+    \item les sites d'accueil de transports maritimes ou aériens,
+    \item les zones spécifiques : zones franches ou balnéaires, comme en République Dominicaine spécialisée dans le tourisme.
+  \end{itemize}
+\item
+  Les flux qui parcourent la région sont de nature variée :
+  \begin{itemize}
+    \item flux matériels ou échanges,
+    \item flux de capitaux dans les flux immatériels,
+    \item flux humains ou mobilités.
+  \end{itemize}
+\item
+  \`{A} l'échelle régionale, les territoires les plus intégrés concentrent les infrastructures de connexion alors que les îles les plus petites sont en marge. \`{A} l'échelle locale, on distingue les littoraux qui concentrent les infrastructures.
+\item
+  L'intégration vient de choix politiques : certains territoires ont choisi une économie extravertie comme le tourisme en République Dominicaine et à Porto Rico. D'autres ont choisi l'agriculture à exportation, ou des industries (par exemple l'industrie pharmaceutique en Jamaïque). Enfin les zones franches attirent les entreprises, certains deviennent des paradis fiscaux, donnant l'anonymat banquier. Le marketing territorial essaye d'attirer les personnes ou les entreprises.
+\end{enumerate}
+
+\chapter[Des territoires inégalement intégrés\dots]{Des territoires inégalement intégrés dans la mondialisation, en fonction des décisions politiques et des stratégies des entreprises}
+
+\section{Les grandes aires de puissance}
+
+\subsection{Les grandes métropoles, moteurs de la mondialisation}
+
+\paragraph{Rappel}
+Une métropole est une ville importante puisqu'elle concentre des fonctions de commandement. Genève, par exemple, a un pouvoir de commandement et est donc une métropole.
+
+\paragraph{Les ports et les aéroports renforcent le statut de métropole}
+Le fait d'avoir un port renforce les fonctions de commandement et renforce les flux matériels. Les aéroports concentrent les mobilités ou flux humains.
+
+\paragraph{Les plus grandes métropoles sont des villes mondiales}
+Les métropoles les plus importantes sont selon Saskia Sassen des villes mondiales. Cette sociologue et géographe met en évidence 4 de ces villes mondiales : New York, Londres, Paris et Tokyo ; celles-ci disposent de CBDs (Central Business Districts), de ports et d'aéroports internationaux.
+
+\paragraph{Les villes les plus peuplées sont des mégapoles}
+On distingue les villes en fonction de leur taille : les plus grandes sont des mégapoles, dès 10\,000\,000 habitants --- suivant la définition de l'ONU. Attention cependant, on peut être une mégapole sans être une métropole internationale.
+
+\paragraph{Plusieurs villes interconnectées forment une mégalopole}
+On a aussi des mégalopoles, espaces urbains où les grandes villes sont reliées entre elles de manière très efficace. Par exemple, la côte Est des \'{E}tats-Unis constitue la mégalopole Bos-Wash : les villes effacent la distance entre elles pour devenir une région. La mégalopole européenne, elle, se situe entre Londres et Milan. On trouve aussi la mégalopole Tokyo-Séoul-Beijing qui comprend la mégalopole Tokyo-Fukuoka, où la San-San à l'ouest des \'{E}tats-Unis en Californie. L'Inde dispose aussi de mégalopoles.
+
+\paragraph{Toutes les métropoles du monde sont mises en relation dans l'Archipel Métropolitain Mondial}
+\`{A} l'échelle mondiale les métropoles forment l'Archipel Métropolitain (ou Mégalopolitain) Mondial. C'est là que les décisions les plus importantes sont prises : tous les espaces urbains majeurs sont mis en relation.
+
+\paragraph{Les quartiers d'affaires sont au c{\oe}ur des métropoles}
+Au sein des villes mondiales les CBDs jouent un rôle majeur, comme la City à Londres (le tout premier) mais Canary Wharf. D'autres CBDs connus sont Manhattan, La Défense, ou encore Shinjuku et Pudong.
+
+\subsection{Les grandes façades maritimes, interfaces de la mondialisation}
+
+\paragraph{Les façades maritimes concentrent les flux et donc les ports}
+90\% des flux matériels circulent par voie maritime. Les ports se concentrent à certains endroits : les façades maritimes.
+
+\paragraph{La façade maritime de la Northern Range favorise les espaces en contact}
+La Northern Range s'étend entre Le Havre sur la Manche et Hambourg en Allemagne. Ces espaces profitent de la littoralisation et deviennent des interfaces qui mettent en relation d'autres espaces.
+
+\paragraph{Les ZIPs concentrent les flux dans les façades}
+Les ZIPs (Zones Industrialo-Portuaires) font le lien entre l'avant-pays maritime et l'arrière pays terrestre. Une façade est alors une succession de ZIPs. Par exemple, le port de Shangaï se trouve à l'embouchure du Fleuve Jaune ; c'est la principale ville portuaire du monde avec deux hubs dont un construit sur la mer à 30km des côtes fait de terre-pleins immenses.
+
+\section{Des espaces moins intégrés voire en marge de la mondialisation}
+
+\subsection{Les périphéries : des espaces plus ou moins intégrés à la mondialisation}
+
+\paragraph{Les pays émergents sont plus intégrés à la mondialisation}
+\`{A} l'échelle mondiale les pays sont plus ou moins intégrés à la mondialisation. Les pays peuvent être émergents, en essor ou consolidés (selon les critères retenus). Pour être un pays émergent, il faut avoir une élévation du niveau de vie moyen avec l'apparition d'une classe moyenne, une stabilité politique, et enfin une certaine croissance démographique ainsi qu'une monnaie stable.
+
+\paragraph{Les BRICS sont les pays émergents les plus connus et développés}
+Les pays émergents les plus connus sont les BRICS (Brésil, Russie, Inde, Chine et Afrique du Sud / South Africa). Depuis 2024 le groupe BRICS+ regroupe d'autres pays comme l'Arabie Saoudite, l'\'{E}gypte, les \'{E}mirats Arabes Unis, l'\'{E}thiopie et l'Iran.
+
+\paragraph{Certains pays émergents comme la Chine sont particulièrement développés et concentrent les flux matériels comme humains}
+Pour la Chine ou le Brésil on peut même parlé de pays émergés vu  leur intégration dans les flux, qu'ils soient matériels ou humains (Brain Drain --- fuite des cerveaux vers ces pays). La Chine est aussi le deuxième pays émetteur d'IDEs (Investissements Directs \'{E}trangers) et comprend 120 entreprises multinationales.
+
+\paragraph{Les BRICS les plus développés soutiennent ceux en difficulté}
+Les BRICS sont qualifiés de grands émergents, et se réunissent avec d'autres pays pour se renforcer. Mais certains émergents sont plus fragiles ou en essor, comme par exemple la Colombie, le Pérou ou encore le Maroc. Par opposition, le plus puissant des BRICS est la Chine --- deuxième pays émetteur et receveur d'IDEs.
+
+\paragraph{Certains BRICS sont dans une position favorable tandis que d'autres sont en régression}
+Il existe des divergences dans les BRICS : le Brésil est émergent consolidé et l'Inde est en essor, alors que le Brésil fait face à une récession et l'Inde continue à s'affirmer, principalement dans le domaine des hautes technologies avec une Silicon Valley indienne. La Russie est aussi un BRICS bien qu'elle connaisse des difficultés liées à son absence de croissance démographique et économique, ou encore liées à l'attaque de l'Ukraine.
+
+\paragraph{Certains pays sont émergents à l'échelle continentale}
+Dans la catégorie des pays émergents on peut inclure d'autres territoires, par exemple en Asie on retrouve les dragons asiatiques, pays émergents à l'échelle du continent qui se sont consolidés --- ceux-ci incluent la Thaïlande, la Malaysie, ou encore l'Indonésie. En Afrique, les quelques pays émergents en essor sont les lions (Maroc, Algérie, Tunisie, \'{E}thiopie, Kenya, ou encore le Nigeria) ; ils sont, à l'échelle de l'Afrique, des pays émergents. En Amérique du Sud on les appelle les jaguars.
+
+\subsection{Les territoires peu intégrés à la mondialisation : les périphéries en développement et les territoires marginalisés}
+
+\paragraph{Les pays moins développés sont désignés par le terme de PMA}
+Les PMAs (Pays les Moins Avancés) sont 45 pays définis par l'ONU comme les moins développés : ils sont 33 en Afrique, 8 en Asie, 3 en Océanie et 1 dans les Antilles (Haïti).
+
+\paragraph{Ces PMAs sont définis par des critères de développement}
+Les principaux critères pour faire partie des PMAs sont un faible niveau de vie (745\$ / personne / an, soit moins de  2\$ / personne / an) en dessous du seuil international de pauvreté, un indice de développement humain (IDH) bas --- inférieur à 0.5, avec par exemple une mortalité infantile élevée ---, une dépendance à une monoactivité, et une population inférieure à 75\,000\,000 habitants.
+
+\paragraph{Certains pays peuvent sortir de la liste des PMAs}
+Le Botswana, situé au large du Golfe de Guinéee, a par exemple réussi à sortir de cette liste en 1994. Plus récemment en 2022 Sao Tomé-et-Principe en est sortie. Le Bangladesh, lui, est sur le point de sortir de cette liste grâce à son industrie textile : les conditions de vie se sont améliorées là bas.
+
+\paragraph{Les émigrés envoient de l'argent à leurs pays d'origines moins développés sous forme de remises}
+Les PMAs vivent beaucoup des remises : des transferts d'argent internationaux migratoires entre les pays où se sont installés les émigrés et leurs pays d'origine. Les Philippines en recoivent par exemple beaucoup des émigrés qui se sont installés dans le golfe Arabo-Persique, riche grâce au pétrole : plus de 30\,000\,000\$ par an.
+
+\paragraph{Les PMAs utilisent des stratégies politiques pour compenser leur difficultés}
+Dans les PMAs l'agriculture vivrière est dominante et de nombreux points freinent le développement : manque d'infrastructures, de sécurité... Certains PMAs valorisent leurs atouts comme le Soudan qui préfite de plus en plus de ressources pétrolières ; d'autres s'intègrent moins à la mondialisation, volontairement, comme la Corée du Nord qui souhaite vivre dans l'otarcie selon ses dictateurs, la dynastie des Kims, conservant seulement des liens avec la Chine et parfois les \'{E}tats-Unis.
+
+\paragraph{Certains territoires sont volontairement coupés de la mondialisation pour des raisons biologiques}
+Dernièrement, l'île des Sentinelles comprend des populations totalement isolées et n'étant donc pas immunisées aux maladies du reste du monde : il est donc interdit d'y aller pour éviter un choc microbien.
+
+\paragraph{D'autres compensent leur manque d'accès aux flux matériels par des flux immatériels}
+Les territoires enclavés, eux, n'ont pas accès à la mer --- par exemple la Suisse, qui reste intégrée à la mondialisation par des flux financiers par exemple.
+
+\section{Les critères et les facteurs de l'intégration à la mondialisation}
+
+\paragraph{Les connexions donnent un rôle de hub central à la mondialisation}
+Tout d'abord, l'accessibilité des territoires est prise en compte : un territoire est avantagé si il est plus accessible, comme en ayant accès à la mer ou en disposant d'infrastructures internationales. Les plus connectés ont un rôle de hub, comme par exemple les grands ports mondiaux tels que Shangaï, ou les aéroports mondiaux comme Atlanta. Les \'{E}tats-Unis, eux, concentrent les câbles sous-marins dans la baie de San Francisco.
+
+\paragraph{L'intégration à la mondialisation nécessite une certaine stabilité politique pour attirer les entreprises sans risques}
+La staibilité politique fait que les entreprises préfèrent s'installer dans certains territoires plutôt que d'autres. Un pays comme le Venezuela qui a les plus grandes réserves de pétrole mondiale n'est pas intégré à la mondialisation à cause de crises politiques.
+
+\paragraph{Les facteurs socio-économiques influent la main-d'{\oe}uvre et donc l'intégration à la mondialisation}
+Des facteurs socio-économiques sont aussi pris en compte : il faut une main d'{\oe}uvre qualifiée dans certains secteurs, notamment les plus profitables.
+
+\paragraph{L'intégration à la mondialisation dépend des décisions politiques}
+Les \'{E}tats jouent un rôle majeur dans la mondialisation par les décisions qu'ils prennent. $\to$ Polycopiés
+
+\paragraph{Les FTNs sont un acteur majeur favorisant l'intégration à la mondialisation}
+Les FTNs (Firmes Trans-Nationales, ou Firmes Multi-Nationales, mais plutôt Entreprises Trans-Nationales) sont le dernier acteur. Elles sont définies par des critères précis : avoir des filiales dans au moins 5 autres pays et un chiffre d'affaire annuel d'au moins 500\,000\,000\$.
+
+\paragraph{Les FTNs représentent des revenus importants}
+Il y a environ 800\,000 filliales de FTNs dans le monde qui emploient 80\,000\,000 personnes pour 80\,000 FTNs. Elle représentent 40\,000\,000\,000\,000\$ de chiffre d'affaire annuel. Parmis les plus grandes on retrouves les GAFAM, ou les BATX --- Baidu, Alibaba, Tencent et Xiaomi. La plus grande FTN française est LVMH --- Louis Vuitton Moët Hennessy.
+
+\section{Une hiérarchie des territoires qui crée de fortes inégalités}
+
+\paragraph{L'indice KOF permet de mesurer l'intégration à la mondialisation}
+Pour mesurer les inégalités de la mondialisation on a inventé un indice, l'indice KOF, qui mesure le degré de mondialisation d'un pays à travers des dimensions économiques, sociales et politiques. Il a été créé par l'EPFZ --- \'{E}cole Polytechnique Fédérale de Zurich.
+
+\paragraph{Il met en avant les inégalités au sein d'un même territoire}
+Cet indice compile une dizaine d'indicateurs et indique que la Suisse est la plus intégrée, alors que la Chine l'est assez peu du fait de son intérieur peu industrialisé. Il met en avant les inégalités territoriales à toutes les échelles.
+
+\begin{figure}[h]
+\centering
+
+\definecolor{blue}{HTML}{0086FF}
+\definecolor{green}{HTML}{A5CD00}
+\definecolor{yellow}{HTML}{FFDD55}
+\setbox0=\hbox{---}
+
+\caption{Les 3 Chines dans la mondialisation}
+
+\vspace{1em}
+
+\includegraphics[width=0.8\textwidth]{China_administrative_svg2pdf.pdf}
+
+\begin{tikzpicture}
+  \draw[<->] (0,0) node [anchor=south] {$-$} -- (0.5\textwidth,0) node [anchor=south] {$+$};
+\end{tikzpicture}
+
+\vspace{1em}
+
+\begin{minipage}{\textwidth}
+  \begin{itemize}
+    \item[{\tikz[baseline={([yshift=-\ht0]current bounding box.center)}]{\filldraw[fill=blue] (0,0) rectangle ++(2em,1em);}}]
+      Chine littorale très intégrée à la mondialisation : un centre d'impulsion
+    \item[{\tikz[baseline={([yshift=-\ht0]current bounding box.center)}]{\filldraw[fill=green] (0,0) rectangle ++(2em,1em);}}]
+      Chine intermédiaire : périphérie intégrée
+    \item[{\tikz[baseline={([yshift=-\ht0]current bounding box.center)}]{\filldraw[fill=yellow] (0,0) rectangle ++(2em,1em);}}]
+      Chine intérieure en marge
+    \item[{\tikz[baseline={([yshift=-\ht0]current bounding box.center)}]{\draw[<->] (0,0) -- (2em,0);}}]
+      Gradient d'intégration à la mondialisation
+  \end{itemize}
+\end{minipage}
+\end{figure}
+\clearpage
+
+\paragraph{Les inégalités sont aussi présentes à l'échelle locale d'une ville}
+\`{A} l'échelle d'une ville, on peu prendre l'exemple de New York City : c'est une des villes les plus riches du monde mais où il y a aussi énormément d'inégalités, le grentrification créant de grands écarts.
+
+\begin{figure}[h]
+\centering
+\caption{Gentrification}
+
+\begin{tikzpicture}
+  \draw (0,0) rectangle (4cm,-1cm);
+  \draw (2cm,-.5cm) node [anchor=center] {Harlem};
+  \draw (1cm,-1cm) rectangle (3cm,-4cm);
+  \draw (0,-1cm) rectangle (4,-6cm);
+  \draw (2cm,-.75cm) edge[->] (2cm,-2cm);
+\end{tikzpicture}
+\end{figure}
+
+\chapter{Coopérations, tensions et régulations aux échelles mondiale, régionale et locale}
+
+La coopération désigne la mise en commun de ressources à différentes échelles pour résoudre un problème.
+
+\end{document}

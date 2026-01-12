@@ -27,7 +27,7 @@
          [2020/01/30 v3.5g French support from the babel system]
 %%
 %%  Babel package for LaTeX version 2e
-%%  Copyright © 1996-2019
+%%  Copyright Â© 1996-2019
 %%            by Daniel Flipo <daniel (dot) flipo (at) free (dot) fr>
 %%
 \LdfInit\CurrentOption{FBclean@on@exit}
@@ -662,9 +662,9 @@
 \def\BabelLanguages{french,acadian}
 \StartBabelCommands*{\BabelLanguages}{date}
     [unicode, fontenc=TU EU1 EU2, charset=utf8]
-  \SetString\monthiiname{février}
-  \SetString\monthviiiname{août}
-  \SetString\monthxiiname{décembre}
+  \SetString\monthiiname{fÃ©vrier}
+  \SetString\monthviiiname{aoÃ»t}
+  \SetString\monthxiiname{dÃ©cembre}
 \StartBabelCommands*{\BabelLanguages}{date}
   \SetStringLoop{month#1name}{%
       janvier,f\'evrier,mars,avril,mai,juin,juillet,%
@@ -905,19 +905,19 @@
 \providecommand*{\FBfigtabshape}{\scshape}
 \StartBabelCommands*{\BabelLanguages}{captions}
       [unicode, fontenc=TU EU1 EU2, charset=utf8]
-   \SetString{\refname}{Références}
-   \SetString{\abstractname}{Résumé}
-   \SetString{\prefacename}{Préface}
-   \SetString{\contentsname}{Table des matières}
-   \SetString{\ccname}{Copie à }
-   \SetString{\proofname}{Démonstration}
-   \SetString{\partfirst}{Première}
-   \SetString{\partsecond}{Deuxième}
+   \SetString{\refname}{RÃ©fÃ©rences}
+   \SetString{\abstractname}{RÃ©sumÃ©}
+   \SetString{\prefacename}{PrÃ©face}
+   \SetString{\contentsname}{Table des matiÃ¨res}
+   \SetString{\ccname}{Copie Ã  }
+   \SetString{\proofname}{DÃ©monstration}
+   \SetString{\partfirst}{PremiÃ¨re}
+   \SetString{\partsecond}{DeuxiÃ¨me}
    \SetStringLoop{ordinal#1}{%
-     \frenchpartfirst,\frenchpartsecond,Troisième,Quatrième,%
-     Cinquième,Sixième,Septième,Huitième,Neuvième,Dixième,Onzième,%
-     Douzième,Treizième,Quatorzième,Quinzième,Seizième,%
-     Dix-septième,Dix-huitième,Dix-neuvième,Vingtième}
+     \frenchpartfirst,\frenchpartsecond,TroisiÃ¨me,QuatriÃ¨me,%
+     CinquiÃ¨me,SixiÃ¨me,SeptiÃ¨me,HuitiÃ¨me,NeuviÃ¨me,DixiÃ¨me,OnziÃ¨me,%
+     DouziÃ¨me,TreiziÃ¨me,QuatorziÃ¨me,QuinziÃ¨me,SeiziÃ¨me,%
+     Dix-septiÃ¨me,Dix-huitiÃ¨me,Dix-neuviÃ¨me,VingtiÃ¨me}
 \StartBabelCommands*{\BabelLanguages}{captions}
    \SetString{\refname}{R\'ef\'erences}
    \SetString{\abstractname}{R\'esum\'e}
@@ -1375,7 +1375,7 @@
                \XeTeXcharclass"202F = \FB@guilnul
              \fi
              \ifFB@active@punct
-               \FBWarning{Option og=« not supported with this version
+               \FBWarning{Option og=Â« not supported with this version
                           of\MessageBreak LuaTeX/XeTeX; reported}%
              \fi
            \else
@@ -1420,7 +1420,7 @@
                \XeTeXcharclass"202F = \FB@guilnul
              \fi
              \ifFB@active@punct
-               \FBWarning{Option fg=» not supported with this version
+               \FBWarning{Option fg=Â» not supported with this version
                           of\MessageBreak LuaTeX/XeTeX; reported}%
              \fi
            \else
